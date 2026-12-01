@@ -220,6 +220,21 @@ export const CITIES: City[] = [
       a('nallapadu', 'Nallapadu', 16.284, 80.406),
     ],
   },
+  {
+    id: 'narasaraopet',
+    name: 'Narasaraopet',
+    state: 'Andhra Pradesh',
+    lat: 16.2349,
+    lng: 80.0493,
+    areas: [
+      a('nrt-centre', 'Town centre / Main Road', 16.2349, 80.0493),
+      a('nrt-bus-stand', 'RTC Bus Stand', 16.2372, 80.0458),
+      a('nrt-prakash-nagar', 'Prakash Nagar', 16.242, 80.056),
+      a('nrt-sattenapalli-road', 'Sattenapalli Road', 16.247, 80.06),
+      a('nrt-guntur-road', 'Guntur Road', 16.233, 80.065),
+      a('nrt-ravipadu-road', 'Ravipadu Road', 16.228, 80.042),
+    ],
+  },
 ];
 
 export const DEFAULT_CITY = 'hyderabad';

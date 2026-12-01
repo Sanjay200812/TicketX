@@ -6,17 +6,17 @@ import { useParams, useRouter } from 'next/navigation';
 import clsx from 'clsx';
 import { AnimatePresence, motion } from 'framer-motion';
 import dynamic from 'next/dynamic';
-import { Accessibility, Box, Car, Eye, LayoutGrid, Loader2, Minus, Plus, Users, UserRound } from 'lucide-react';
+import { Accessibility, Box, Car, Eye, LayoutGrid, Loader2, Minus, Plus, Sparkles, Users, UserRound } from 'lucide-react';
 import { Page } from '@/components/Page';
 import { BookingHeader } from '@/components/BookingChrome';
 import { Button } from '@/components/ui';
-import { BOOKING_HOLD_MS, getShow, parseShowId, seatLayout, showsForMovieAtCinema } from '@/lib/shows';
-import { MAX_SEATS } from '@/lib/catalog';
+import { bestSeats, getShow, parseShowId, seatLayout, showsForMovieAtCinema } from '@/lib/shows';
 import { inr, time12 } from '@/lib/format';
 import { isPast, useNow } from '@/lib/hooks';
 import { useTicketX } from '@/context/TicketXContext';
 import { useCatalog } from '@/context/CatalogContext';
 import type { Seat, SeatLayout } from '@/lib/types';
+import type { CameraView } from '@/components/Auditorium3D';
 
 // WebGL only runs in the browser; the placeholder matches the canvas background so nothing flashes
 const Auditorium3D = dynamic(() => import('@/components/Auditorium3D'), {
@@ -69,18 +69,22 @@ const RECLINER_COLOR = '#6b4630';
 
 function SeatSelection({ show, movie, cinema }: NonNullable<ReturnType<typeof getShow>>) {
   const router = useRouter();
-  const { index } = useCatalog();
+  const { index, settings, taken: takenElsewhere } = useCatalog();
   const { bookings, draft, setDraft, toast, hydrated } = useTicketX();
   const now = useNow();
-  const [qty, setQty] = useState<number | null>(null);
+  const maxSeats = settings.maxSeats;
   const [qtyOpen, setQtyOpen] = useState(false);
   const [selected, setSelected] = useState<Seat[]>([]);
   const [mode, setMode] = useState<'2d' | '3d'>('2d');
-  const [camView, setCamView] = useState<'overview' | 'seat'>('overview');
+  const [camView, setCamView] = useState<CameraView>('overview');
 
+  // Seats already booked on TicketX (by anyone, plus this device's own bookings) show as sold
   const takenByUser = useMemo(
-    () => bookings.filter((b) => b.showId === show.id && b.status === 'confirmed').flatMap((b) => b.seats.map((s) => s.id)),
-    [bookings, show.id],
+    () => [
+      ...(takenElsewhere[show.id] ?? []),
+      ...bookings.filter((b) => b.showId === show.id && b.status === 'confirmed').flatMap((b) => b.seats.map((s) => s.id)),
+    ],
+    [bookings, show.id, takenElsewhere],
   );
   const layout = useMemo(
     () => seatLayout(show, { taken: takenByUser, wheelchair: cinema.amenities.includes('Wheelchair Access') }),
@@ -100,9 +104,6 @@ function SeatSelection({ show, movie, cinema }: NonNullable<ReturnType<typeof ge
     if (draft?.showId === show.id && draft.seats.length) {
       const seats = layout.rows.flatMap((r) => r.cells).filter((c): c is Seat => !!c && draft.seats.some((d) => d.id === c.id));
       setSelected(seats);
-      setQty(seats.length);
-    } else {
-      setQtyOpen(true);
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [hydrated]);
@@ -110,39 +111,42 @@ function SeatSelection({ show, movie, cinema }: NonNullable<ReturnType<typeof ge
   const started = isPast(show.date, show.time, now);
   const total = selected.reduce((a, s) => a + tierById[s.tierId].price, 0);
 
+  // Tap seats one by one, like District: up to the booking limit, all in one class
   const pick = (seat: Seat) => {
-    if (!qty) return setQtyOpen(true);
     if (selected.some((s) => s.id === seat.id)) {
       setSelected(selected.filter((s) => s.id !== seat.id));
       return;
     }
-    // Like the cinema apps: a tap fills the remaining tickets with seats to the right in the same block
-    let base = selected.length >= qty ? [] : selected;
-    if (base.some((s) => s.tierId !== seat.tierId)) {
-      toast('All seats in a booking need to be in the same class', 'info');
-      base = [];
+    if (selected.length && selected[0].tierId !== seat.tierId) {
+      toast(`Switched to ${tierById[seat.tierId].label}: one booking can only have seats in one class`, 'info');
+      setSelected([seat]);
+      return;
     }
-    const need = qty - base.length;
-    const row = layout.rows.find((r) => r.row === seat.row)!;
-    const start = row.cells.findIndex((c) => c?.id === seat.id);
-    const run: Seat[] = [];
-    for (let i = start; i < row.cells.length && run.length < need; i++) {
-      const c = row.cells[i];
-      if (!c || c.status !== 'available' || base.some((b) => b.id === c.id)) break;
-      run.push(c);
+    if (selected.length >= maxSeats) {
+      toast(`You can book up to ${maxSeats} seats at a time`, 'info');
+      return;
     }
-    if (run.length === 0) run.push(seat);
-    setSelected([...base, ...run]);
+    setSelected([...selected, seat]);
+  };
+
+  const pickBest = (n: number) => {
+    const best = bestSeats(layout, n);
+    if (!best) {
+      toast(`There aren't ${n} seats together in one class. Tap seats on the map instead.`, 'error');
+      return;
+    }
+    setSelected(best);
+    toast(`Picked ${best.map((x) => x.id).join(', ')}`, 'success');
   };
 
   const proceed = () => {
     setDraft({
       showId: show.id,
       seats: selected.map((s) => ({ id: s.id, tierId: s.tierId, price: tierById[s.tierId].price, label: tierById[s.tierId].label })),
-      holdUntil: Date.now() + BOOKING_HOLD_MS,
+      holdUntil: Date.now() + settings.holdMinutes * 60 * 1000,
       promo: null,
     });
-    toast(`${selected.length} seat${selected.length > 1 ? 's' : ''} held for 8 minutes`, 'success');
+    toast(`${selected.length} seat${selected.length > 1 ? 's' : ''} held for ${settings.holdMinutes} minutes`, 'success');
     router.push(`/book/${show.id}/checkout`, { transitionTypes: ['nav-forward'] });
   };
 
@@ -156,7 +160,7 @@ function SeatSelection({ show, movie, cinema }: NonNullable<ReturnType<typeof ge
         backHref={`/movies/${movie.id}/shows`}
         right={
           <button onClick={() => setQtyOpen(true)} className="flex h-9 shrink-0 items-center gap-1.5 rounded-lg border border-line-strong px-3 text-sm font-medium hover:bg-white/5">
-            {qty ?? '–'} {qty === 1 ? 'ticket' : 'tickets'}
+            <Sparkles size={14} className="text-marquee" /> Best seats
           </button>
         }
       />
@@ -185,7 +189,12 @@ function SeatSelection({ show, movie, cinema }: NonNullable<ReturnType<typeof ge
         </div>
       </div>
 
-      {started ? (
+      {!settings.bookingsOpen ? (
+        <div className="mx-auto max-w-md px-4 py-24 text-center">
+          <h2 className="text-xl font-semibold">Bookings are paused</h2>
+          <p className="mt-2 text-sm text-muted">Online booking is temporarily switched off. Please check back shortly.</p>
+        </div>
+      ) : started ? (
         <div className="mx-auto max-w-md px-4 py-24 text-center">
           <h2 className="text-xl font-semibold">Bookings for this show have closed</h2>
           <p className="mt-2 text-sm text-muted">Pick a later showtime above.</p>
@@ -248,25 +257,37 @@ function SeatSelection({ show, movie, cinema }: NonNullable<ReturnType<typeof ge
                     view={camView}
                     focusSeat={selected[selected.length - 1]?.id}
                   />
-                  <div className="pointer-events-none absolute inset-x-0 top-0 flex items-start justify-between gap-3 p-3">
-                    <span className="rounded-md bg-black/55 px-2.5 py-1.5 text-[11.5px] text-cream/80 backdrop-blur">
-                      {camView === 'seat' ? `Your view from ${selected[selected.length - 1]?.id}` : 'Drag to look around · scroll or pinch to zoom · tap a seat'}
+                  <div className="pointer-events-none absolute inset-x-0 top-0 flex items-start justify-end gap-2 p-2 sm:justify-between sm:p-3">
+                    <span className="hidden rounded-md bg-black/55 px-2.5 py-1.5 text-[11.5px] text-cream/80 backdrop-blur sm:block">
+                      {camView === 'seat' ? `Your view from ${selected[selected.length - 1]?.id}` : 'Drag to look around · pinch or scroll to zoom · tap a seat'}
                     </span>
-                    <div className="pointer-events-auto flex gap-2">
-                      {camView === 'seat' ? (
-                        <button onClick={() => setCamView('overview')} className="flex items-center gap-1.5 rounded-md bg-black/60 px-3 py-1.5 text-xs font-medium text-cream backdrop-blur hover:bg-black/80">
-                          <Box size={13} /> Overview
-                        </button>
-                      ) : (
+                    <div className="no-scrollbar pointer-events-auto flex max-w-full gap-1 overflow-x-auto rounded-lg bg-black/60 p-1 backdrop-blur">
+                      {(
+                        [
+                          ['overview', 'Overview'],
+                          ['back', 'Back'],
+                          ['side', 'Side'],
+                        ] as const
+                      ).map(([id, label]) => (
                         <button
-                          disabled={selected.length === 0}
-                          onClick={() => setCamView('seat')}
-                          className="flex items-center gap-1.5 rounded-md bg-marquee px-3 py-1.5 text-xs font-semibold text-white transition-opacity hover:bg-marquee-deep disabled:opacity-40"
-                          title={selected.length ? 'See the screen from your seat' : 'Pick a seat first'}
+                          key={id}
+                          onClick={() => setCamView(id)}
+                          className={clsx('shrink-0 rounded-md px-2 py-1 text-[11.5px] font-medium transition-colors sm:px-2.5 sm:py-1.5 sm:text-xs', camView === id ? 'bg-cream text-canvas' : 'text-cream/80 hover:bg-white/10')}
                         >
-                          <Eye size={13} /> View from seat
+                          {label}
                         </button>
-                      )}
+                      ))}
+                      <button
+                        disabled={selected.length === 0}
+                        onClick={() => setCamView('seat')}
+                        className={clsx(
+                          'flex shrink-0 items-center gap-1 rounded-md px-2 py-1 text-[11.5px] font-semibold transition-colors disabled:opacity-40 sm:px-2.5 sm:py-1.5 sm:text-xs',
+                          camView === 'seat' ? 'bg-cream text-canvas' : 'bg-marquee text-white hover:bg-marquee-deep',
+                        )}
+                        title={selected.length ? 'See the screen from your seat' : 'Pick a seat first'}
+                      >
+                        <Eye size={13} /> My seat
+                      </button>
                     </div>
                   </div>
                   <div className="pointer-events-none absolute inset-x-0 bottom-0 flex flex-wrap justify-center gap-x-4 gap-y-1 bg-gradient-to-t from-black/75 to-transparent px-3 pb-3 pt-10 text-[11.5px] text-cream/80">
@@ -308,11 +329,14 @@ function SeatSelection({ show, movie, cinema }: NonNullable<ReturnType<typeof ge
                     .join(', ')}
                 </div>
                 <div className="text-xs text-muted">
-                  {selected.length} of {qty} selected · {Array.from(new Set(selected.map((s) => tierById[s.tierId].label))).join(', ')}
+                  {selected.length} {selected.length === 1 ? 'seat' : 'seats'} · {tierById[selected[0].tierId].label} · up to {maxSeats} per booking
                 </div>
               </div>
-              <Button size="lg" disabled={selected.length !== qty} onClick={proceed} className="min-w-[180px]">
-                {selected.length !== qty ? `Select ${qty! - selected.length} more` : `Pay ${inr(total)}`}
+              <button onClick={() => setSelected([])} className="hidden text-sm text-muted hover:text-cream sm:block">
+                Clear
+              </button>
+              <Button size="lg" onClick={proceed} className="min-w-[180px]">
+                Pay {inr(total)}
               </Button>
             </div>
           </motion.div>
@@ -321,17 +345,14 @@ function SeatSelection({ show, movie, cinema }: NonNullable<ReturnType<typeof ge
 
       <QuantitySheet
         open={qtyOpen}
-        initial={qty ?? 2}
-        max={Math.min(MAX_SEATS, Math.max(1, free))}
+        initial={Math.max(1, selected.length || 2)}
+        max={Math.min(maxSeats, Math.max(1, free))}
+        limit={maxSeats}
         prices={layout.tiers.map((t) => ({ label: t.label, price: t.price, soldOut: t.avail === 0 }))}
-        onClose={() => {
-          setQtyOpen(false);
-          if (!qty) setQty(Math.min(2, Math.max(1, free)));
-        }}
+        onClose={() => setQtyOpen(false)}
         onConfirm={(n) => {
-          setQty(n);
-          if (selected.length > n) setSelected(selected.slice(0, n));
           setQtyOpen(false);
+          pickBest(n);
         }}
       />
     </Page>
@@ -482,6 +503,7 @@ function QuantitySheet({
   open,
   initial,
   max,
+  limit,
   prices,
   onClose,
   onConfirm,
@@ -489,6 +511,7 @@ function QuantitySheet({
   open: boolean;
   initial: number;
   max: number;
+  limit: number;
   prices: { label: string; price: number; soldOut: boolean }[];
   onClose: () => void;
   onConfirm: (n: number) => void;
@@ -512,7 +535,8 @@ function QuantitySheet({
             exit={{ y: 40, opacity: 0 }}
             transition={{ type: 'spring', stiffness: 380, damping: 34 }}
           >
-            <h2 className="text-center text-lg font-semibold">How many seats?</h2>
+            <h2 className="text-center text-lg font-semibold">Find the best seats together</h2>
+            <p className="mt-1 text-center text-xs text-muted">Or close this and tap any seats on the map</p>
             <div className="mt-6 flex h-20 flex-col items-center justify-center">
               <AnimatePresence mode="popLayout">
                 <motion.div key={n} initial={{ y: 12, opacity: 0 }} animate={{ y: 0, opacity: 1 }} exit={{ y: -12, opacity: 0 }} transition={{ duration: 0.18 }} className="flex flex-col items-center">
@@ -523,7 +547,7 @@ function QuantitySheet({
             </div>
             <div className="mt-5 flex justify-center">
               <div className="grid grid-cols-5 gap-2 sm:flex sm:gap-1.5">
-                {Array.from({ length: MAX_SEATS }).map((_, i) => (
+                {Array.from({ length: limit }).map((_, i) => (
                   <button
                     key={i}
                     disabled={i + 1 > max}
@@ -538,7 +562,7 @@ function QuantitySheet({
                 ))}
               </div>
             </div>
-            <p className="mt-3 text-center text-[11.5px] text-faint">Up to {MAX_SEATS} tickets per booking</p>
+            <p className="mt-3 text-center text-[11.5px] text-faint">Up to {limit} tickets per booking</p>
             <div className="mt-5 flex flex-wrap justify-center gap-x-6 gap-y-3 border-t border-line pt-5">
               {prices.map((p) => (
                 <div key={p.label} className="text-center">
@@ -549,7 +573,7 @@ function QuantitySheet({
               ))}
             </div>
             <Button size="lg" className="mt-6 w-full" onClick={() => onConfirm(n)}>
-              Select seats
+              Pick {n} best {n === 1 ? 'seat' : 'seats'}
             </Button>
           </motion.div>
         </motion.div>

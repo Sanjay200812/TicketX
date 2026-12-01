@@ -1,4 +1,5 @@
 import type { Cinema, Movie } from './types';
+import type { OfferRule, Settings, ShowEdit } from './admin-types';
 
 /**
  * One listed show, as captured from District:
@@ -13,4 +14,10 @@ export type CityPayload = {
   movies: Movie[];
   cinemas: Cinema[];
   sessions: RawSession[];
+  settings: Settings;
+  offers: OfferRule[];
+  /** Admin edits to single shows (hidden, new prices), keyed by show id */
+  showEdits: Record<string, ShowEdit>;
+  /** Seats already booked on TicketX, keyed by show id */
+  taken: Record<string, string[]>;
 };

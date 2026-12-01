@@ -6,3 +6,6 @@ next-env.d.ts
 .env*.local
 TicketX Resources/trailers/*.mp4
 .claude/
+
+# Admin edits and bookings (local data)
+store/

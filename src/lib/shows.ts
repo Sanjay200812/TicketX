@@ -1,5 +1,6 @@
 import type { Cinema, Movie, Seat, SeatLayout, SeatTier, Show } from './types';
 import type { CityPayload, RawSession } from './payload';
+import type { ShowEdit } from './admin-types';
 import { formatName, isReclinerClass, className, slugify } from './normalize';
 
 /* ---------- deterministic randomness ---------- */
@@ -59,9 +60,12 @@ export type ShowIndex = {
   byMovie: Map<number, RawSession[]>;
   /** For each film, the listed dates and the busiest one (used to carry the schedule forward) */
   movieDates: Map<number, { dates: string[]; template: string }>;
+  showEdits: Record<string, ShowEdit>;
+  /** Keep shows the admin hid (the admin dashboard lists them so they can be shown again) */
+  includeHidden: boolean;
 };
 
-export function buildIndex(p: CityPayload): ShowIndex {
+export function buildIndex(p: CityPayload, opts: { includeHidden?: boolean } = {}): ShowIndex {
   const byMovie = new Map<number, RawSession[]>();
   for (const s of p.sessions) byMovie.set(s[0], [...(byMovie.get(s[0]) ?? []), s]);
   const movieDates = new Map<number, { dates: string[]; template: string }>();
@@ -72,7 +76,7 @@ export function buildIndex(p: CityPayload): ShowIndex {
     const template = [...count.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))[0][0];
     movieDates.set(did, { dates, template });
   }
-  return { city: p.city, movies: p.movies, cinemas: p.cinemas, byMovie, movieDates };
+  return { city: p.city, movies: p.movies, cinemas: p.cinemas, byMovie, movieDates, showEdits: p.showEdits ?? {}, includeHidden: !!opts.includeHidden };
 }
 
 /** Dates to offer in the date strip for a film */
@@ -93,7 +97,13 @@ function showId(city: string, s: RawSession, date: string) {
 
 function toShow(ix: ShowIndex, s: RawSession, movie: Movie, date: string, listed: boolean): Show {
   const id = showId(ix.city, s, date);
-  let classes = s[8].filter((c) => c[2] > 0).map(([label, price, total, avail]) => ({ label: className(label), price, total, avail: Math.max(0, Math.min(total, avail)) }));
+  const edit = ix.showEdits[id];
+  let classes = s[8]
+    .filter((c) => c[2] > 0)
+    .map(([label, price, total, avail]) => {
+      const name = className(label);
+      return { label: name, price: edit?.prices?.[name] ?? price, total, avail: Math.max(0, Math.min(total, avail)) };
+    });
   if (!listed) {
     // Carried-forward days: estimate how full the show is from the time of day and how far ahead it is
     const r = rng(`occ|${id}`);
@@ -127,8 +137,11 @@ function toShow(ix: ShowIndex, s: RawSession, movie: Movie, date: string, listed
     minPrice: prices.length ? Math.min(...prices) : 0,
     maxPrice: prices.length ? Math.max(...prices) : 0,
     listed,
+    hidden: !!edit?.hidden || undefined,
   };
 }
+
+const visible = (ix: ShowIndex) => (sh: Show) => ix.includeHidden || !sh.hidden;
 
 /** Sessions of a film on a date: as listed, or carried forward from its busiest listed day */
 function sessionsOn(ix: ShowIndex, movie: Movie, date: string): { sessions: RawSession[]; listed: boolean } {
@@ -146,6 +159,7 @@ export function showsForMovieAtCinema(ix: ShowIndex, movie: Movie, cinema: Cinem
   return sessions
     .filter((s) => String(s[1]) === cinema.id)
     .map((s) => toShow(ix, s, movie, date, listed))
+    .filter(visible(ix))
     .sort((a, b) => a.time.localeCompare(b.time));
 }
 
@@ -154,6 +168,7 @@ export function showsForMovie(ix: ShowIndex, movie: Movie, cinemas: Cinema[], da
   const byCinema = new Map<string, Show[]>();
   for (const s of sessions) {
     const sh = toShow(ix, s, movie, date, listed);
+    if (!visible(ix)(sh)) continue;
     byCinema.set(sh.cinemaId, [...(byCinema.get(sh.cinemaId) ?? []), sh]);
   }
   return cinemas
@@ -271,6 +286,8 @@ export function seatLayout(show: Show, opts: { taken?: string[]; wheelchair?: bo
       delete (s as Partial<Seat & { w: number }>).w;
       if (taken.includes(s.id)) s.status = 'sold';
     });
+    // Seats booked on TicketX come off the free count too
+    tier.avail = seatsInClass.filter((s) => s.status === 'available').length;
     classRows.forEach((cr) => rows.push({ row: cr.row, tierId: tier.id, cells: cr.cells }));
   }
 
@@ -281,6 +298,38 @@ export function seatLayout(show: Show, opts: { taken?: string[]; wheelchair?: bo
   }
 
   return { tiers: plans.map((p) => p.tier), rows };
+}
+
+/**
+ * The best N free seats side by side within one block of one class: rows about two-thirds of the way back
+ * from the screen and close to the centre score highest. Returns null if no class has N together.
+ */
+export function bestSeats(layout: SeatLayout, n: number): Seat[] | null {
+  const total = layout.rows.length;
+  let best: { seats: Seat[]; score: number } | null = null;
+  layout.rows.forEach((row, ri) => {
+    const fromScreen = total > 1 ? 1 - ri / (total - 1) : 0.5; // 0 at the screen, 1 at the back
+    const rowScore = 1 - Math.abs(fromScreen - 0.65) * 1.4;
+    const seats = row.cells.filter((c): c is Seat => !!c);
+    const mid = (seats.length + 1) / 2;
+    // walk each run of free seats inside a block (aisles break runs)
+    let run: Seat[] = [];
+    const flush = () => {
+      for (let i = 0; i + n <= run.length; i++) {
+        const pick = run.slice(i, i + n);
+        const centre = (pick[0].number + pick[n - 1].number) / 2;
+        const score = rowScore - (Math.abs(centre - mid) / Math.max(1, mid)) * 0.8;
+        if (!best || score > best.score) best = { seats: pick, score };
+      }
+      run = [];
+    };
+    row.cells.forEach((c) => {
+      if (c && c.status === 'available') run.push(c);
+      else flush();
+    });
+    flush();
+  });
+  return best ? (best as { seats: Seat[] }).seats : null;
 }
 
 export const BOOKING_HOLD_MS = 8 * 60 * 1000;

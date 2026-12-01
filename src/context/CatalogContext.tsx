@@ -5,6 +5,7 @@ import type { Cinema, City, Movie } from '@/lib/types';
 import type { CityPayload } from '@/lib/payload';
 import { buildIndex, type ShowIndex } from '@/lib/shows';
 import { getCity } from '@/lib/cities';
+import type { OfferRule, Settings } from '@/lib/admin-types';
 
 type CatalogCtx = {
   city: City;
@@ -15,6 +16,10 @@ type CatalogCtx = {
   featured: Movie[];
   cinemas: Cinema[];
   index: ShowIndex;
+  settings: Settings;
+  offers: OfferRule[];
+  /** Seats already booked on TicketX, by show id */
+  taken: Record<string, string[]>;
   getMovie: (id: string) => Movie | undefined;
 };
 
@@ -26,7 +31,8 @@ export function CatalogProvider({ payload, children }: { payload: CityPayload; c
     const byId = new Map(movies.map((m) => [m.id, m]));
     const nowShowing = movies.filter((m) => m.status === 'now_showing');
     const comingSoon = movies.filter((m) => m.status === 'coming_soon').sort((a, b) => (a.releaseDate || '9').localeCompare(b.releaseDate || '9'));
-    const featured = nowShowing.filter((m) => m.backdropUrl && m.posterUrl && !m.advance).slice(0, 6);
+    // Films the admin pinned come first, then the busiest films with good artwork
+    const featured = [...nowShowing.filter((m) => m.featured), ...nowShowing.filter((m) => !m.featured && m.backdropUrl && m.posterUrl && !m.advance)].slice(0, 6);
     return {
       city: getCity(payload.city),
       fetchedAt: payload.fetchedAt,
@@ -36,6 +42,9 @@ export function CatalogProvider({ payload, children }: { payload: CityPayload; c
       featured: featured.length >= 3 ? featured : nowShowing.slice(0, 5),
       cinemas,
       index: buildIndex(payload),
+      settings: payload.settings,
+      offers: payload.offers,
+      taken: payload.taken,
       // Links may use the full id ("225928-o-m-operation-mole") or just District's number
       getMovie: (id: string) => byId.get(id) ?? (/^\d+/.test(id) ? movies.find((m) => m.did === parseInt(id, 10)) : undefined),
     };

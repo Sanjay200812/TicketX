@@ -9,7 +9,6 @@ import { Hero } from '@/components/Hero';
 import { MovieCard } from '@/components/MovieCard';
 import { Rail } from '@/components/Rail';
 import { Chip, SectionHeader } from '@/components/ui';
-import { OFFERS } from '@/lib/catalog';
 import { useArea, useCinemas, useTicketX } from '@/context/TicketXContext';
 import { useCatalog } from '@/context/CatalogContext';
 import type { Language } from '@/lib/types';
@@ -22,7 +21,7 @@ export default function HomePage() {
   useEffect(() => {
     if (hydrated && !chosenArea) openCityPicker(true);
   }, [hydrated, chosenArea, openCityPicker]);
-  const { featured, nowShowing: allNow, comingSoon, city } = useCatalog();
+  const { featured, nowShowing: allNow, comingSoon, city, offers } = useCatalog();
   const [lang, setLang] = useState<Language | 'All'>('All');
   // Language chips: the languages actually playing in this city, most common first
   const LANGS = useMemo<(Language | 'All')[]>(() => {
@@ -75,7 +74,7 @@ export default function HomePage() {
         <section id="offers" className="scroll-mt-24">
           <SectionHeader title="Offers for you" sub="Apply the code at checkout" />
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-            {OFFERS.map((o) => (
+            {offers.map((o) => (
               <div key={o.code} className="relative flex overflow-hidden rounded-xl border border-line bg-panel">
                 <div className="flex-1 p-4">
                   <p className="text-[15px] font-semibold leading-snug">{o.title}</p>

@@ -8,7 +8,7 @@ import type { Cinema, Movie, Show } from '@/lib/types';
 import type { PriceResult } from '@/lib/format';
 import { inr, shortDate, time12 } from '@/lib/format';
 import { Poster } from './Poster';
-import { CONVENIENCE_FEE_PER_TICKET } from '@/lib/catalog';
+import { useCatalog } from '@/context/CatalogContext';
 
 export function OrderSummary({
   movie,
@@ -26,6 +26,7 @@ export function OrderSummary({
   className?: string;
 }) {
   const [feeOpen, setFeeOpen] = useState(false);
+  const { settings } = useCatalog();
   const tiers = Array.from(new Set(seats.map((s) => s.tierId)));
 
   return (
@@ -71,8 +72,8 @@ export function OrderSummary({
             {feeOpen && (
               <motion.div initial={{ height: 0, opacity: 0 }} animate={{ height: 'auto', opacity: 1 }} exit={{ height: 0, opacity: 0 }} className="overflow-hidden">
                 <div className="mt-2 space-y-1.5 border-l border-line pl-3 text-xs text-faint">
-                  <Line label={`Base fee (${inr(CONVENIENCE_FEE_PER_TICKET)} × ${seats.length})`} value={inr(price.convenienceFee, 2)} />
-                  <Line label="IGST @ 18%" value={inr(price.gstOnFee, 2)} />
+                  <Line label={`Base fee (${inr(settings.convenienceFee)} × ${seats.length})`} value={inr(price.convenienceFee, 2)} />
+                  <Line label={`IGST @ ${settings.gstPercent}%`} value={inr(price.gstOnFee, 2)} />
                 </div>
               </motion.div>
             )}

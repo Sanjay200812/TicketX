@@ -1,4 +1,4 @@
-import { CONVENIENCE_FEE_PER_TICKET, GST_RATE } from './catalog';
+import type { OfferRule, Settings } from './admin-types';
 import { parseDateKey } from './shows';
 import type { Show } from './types';
 
@@ -54,6 +54,8 @@ export type PriceInput = {
   seats: { id: string; price: number }[];
   promo?: string | null;
   firstBooking: boolean;
+  offers: OfferRule[];
+  settings: Pick<Settings, 'convenienceFee' | 'gstPercent'>;
 };
 
 export type PriceResult = {
@@ -67,39 +69,44 @@ export type PriceResult = {
 };
 
 const isPremium = (format: string) => /imax|4dx|mx4d/i.test(format);
+const DAY_NAMES = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
 
-export function priceBooking({ show, seats, promo, firstBooking }: PriceInput): PriceResult {
+/** Checks a promo code against its rules; returns the discount or why it can't be used */
+export function applyOffer(rule: OfferRule | undefined, ctx: { show: Show; tickets: number; ticketTotal: number; firstBooking: boolean }): { discount: number; error?: string } {
+  if (!rule || !rule.active) return { discount: 0, error: 'That code is not valid.' };
+  const dow = parseDateKey(ctx.show.date).getDay();
+  const hour = Number(ctx.show.time.slice(0, 2));
+  if (rule.firstBookingOnly && !ctx.firstBooking) return { discount: 0, error: 'This code is only for your first booking.' };
+  if (rule.weekdays?.length && !rule.weekdays.includes(dow))
+    return { discount: 0, error: `Valid only for ${rule.weekdays.map((d) => DAY_NAMES[d]).join(', ')} shows.` };
+  if (rule.beforeHour !== undefined && hour >= rule.beforeHour)
+    return { discount: 0, error: `Valid only for shows starting before ${time12(`${String(rule.beforeHour).padStart(2, '0')}:00`)}.` };
+  if (rule.excludePremium && isPremium(ctx.show.format)) return { discount: 0, error: 'Not valid on IMAX or 4DX shows.' };
+  if (rule.minTickets && ctx.tickets < rule.minTickets) return { discount: 0, error: `Book at least ${rule.minTickets} tickets to use this code.` };
+  const raw = rule.type === 'percent' ? Math.round((ctx.ticketTotal * rule.value) / 100) : rule.value;
+  const capped = rule.type === 'percent' && rule.maxDiscount ? Math.min(raw, rule.maxDiscount) : raw;
+  return { discount: Math.max(0, Math.min(capped, ctx.ticketTotal)) };
+}
+
+export function priceBooking({ show, seats, promo, firstBooking, offers, settings }: PriceInput): PriceResult {
   const ticketTotal = seats.reduce((a, s) => a + s.price, 0);
-  const convenienceFee = seats.length * CONVENIENCE_FEE_PER_TICKET;
-  const gstOnFee = Math.round(convenienceFee * GST_RATE * 100) / 100;
+  const convenienceFee = seats.length * settings.convenienceFee;
+  const gstOnFee = Math.round(convenienceFee * (settings.gstPercent / 100) * 100) / 100;
   let discount = 0;
   let promoError: string | undefined;
   let promoApplied: string | undefined;
 
   if (promo) {
     const code = promo.trim().toUpperCase();
-    const dow = parseDateKey(show.date).getDay();
-    const hour = Number(show.time.slice(0, 2));
-    switch (code) {
-      case 'FIRSTSHOW':
-        if (!firstBooking) promoError = 'This code is only for your first booking.';
-        else discount = Math.min(150, Math.round(ticketTotal * 0.2));
-        break;
-      case 'WEEKDAY100':
-        if (dow < 1 || dow > 4) promoError = 'Valid only for Monday to Thursday shows.';
-        else if (seats.length < 2) promoError = 'Book at least 2 tickets to use this code.';
-        else discount = 100;
-        break;
-      case 'MORNING':
-        if (hour >= 12) promoError = 'Valid only for shows starting before 12:00 PM.';
-        else if (isPremium(show.format)) promoError = 'Not valid on IMAX or 4DX shows.';
-        else if (seats.length < 2) promoError = 'Book at least 2 tickets to use this code.';
-        else discount = 60;
-        break;
-      default:
-        promoError = 'That code is not valid.';
+    const res = applyOffer(
+      offers.find((o) => o.code.toUpperCase() === code),
+      { show, tickets: seats.length, ticketTotal, firstBooking },
+    );
+    if (res.error) promoError = res.error;
+    else {
+      discount = res.discount;
+      promoApplied = code;
     }
-    if (!promoError) promoApplied = code;
   }
 
   const total = Math.round((ticketTotal + convenienceFee + gstOnFee - discount) * 100) / 100;
