@@ -110,8 +110,7 @@
   "cert": "UA16+",
   "lang": "Japanese",
   "langs": [
-   "Japanese",
-   "English"
+   "Japanese"
   ],
   "genre": [
    "Action",
@@ -224,7 +223,7 @@
   "name": "Dune: Part Three",
   "desc": "Twelve years after the events of the previous chapter, Paul Atreides rules as Emperor of the known universe but faces mounting rebellion from rival Houses and internal betrayal. Worshipped by the Fremen and feared by his enemies, he must confront the cost of power and the consequences of his choices. As alliances shift and a new generation emerges, Paul’s reign is tested in ways he never imagined.",
   "rel": "2026-12-18",
-  "cert": "",
+  "cert": "UA16+",
   "lang": "English",
   "langs": [
    "English",
@@ -300,12 +299,12 @@
   "dur": 150,
   "poster": "https://cdn.district.in/movies-assets/images/cinema/avenger-%20(1)-3e6ab470-d6ae-11f1-9d08-63dbb7fa7e8c.jpg",
   "hori": "https://cdn.district.in/movies-assets/images/cinema/1_Horizontal_Poster2-b8bf3740-8452-11f1-a030-59d1336c1fd2.jpg",
-  "yt": "bpS_ad651bE",
+  "yt": "ToA6HdbOiPY",
   "trailers": {
-   "English": "NEB6j0-ZYDQ",
-   "Hindi": "mWlmcjwV44o",
-   "Tamil": "Gywm6HI8iEQ",
-   "Telugu": "bpS_ad651bE"
+   "English": "7SlptRQ_kPU",
+   "Hindi": "WwXD5OTlyHg",
+   "Tamil": "hilrq8m9t8I",
+   "Telugu": "ToA6HdbOiPY"
   },
   "cast": [
    {
@@ -633,7 +632,13 @@
     "photo": "https://cdn.district.in/movies-assets/images/cinema/michael-showalter-A-11890eb0-42fd-11f1-ac3f-370be4dfc807.jpg"
    }
   ],
-  "ratings": []
+  "ratings": [
+   {
+    "by": "The Times of India",
+    "value": 3,
+    "base": 5
+   }
+  ]
  },
  {
   "id": 215820,
@@ -846,7 +851,7 @@
  {
   "id": 203295,
   "name": "Aakasamlo Oka Tara",
-  "desc": "Embarking on a perilous journey across deep forested terrains, a rugged wanderer named Deva faces severe wilderness elements to uncover a long-buried historic map, racing to protect his village from corporate greed.",
+  "desc": "Kalpana’s dream of becoming an astronaut seems impossible in a village that questions her ambitions. After marriage, Krishna learns what she longs for and quietly puts his own plans aside to help her pursue it.",
   "rel": "2026-11-20",
   "cert": "UA13+",
   "lang": "Telugu",
@@ -858,7 +863,7 @@
    "Romance"
   ],
   "dur": 159,
-  "poster": "https://cdn.district.in/movies-assets/images/cinema/alot-31016650-e4a8-11f1-a839-471adcb636b4.jpg",
+  "poster": "https://cdn.district.in/movies-assets/images/cinema/aaa-b442ca80-e8a5-11f1-a59c-a9ef15aff976.jpg",
   "hori": "https://cdn.district.in/movies-assets/images/cinema/aot-cover-41db3640-e4a8-11f1-b85a-6dcc6fa9d9d5.jpg",
   "yt": "hXPXHfgHvzU",
   "trailers": {
@@ -1053,7 +1058,7 @@
  {
   "id": 239967,
   "name": "AOT",
-  "desc": "Embarking on a perilous journey across deep forested terrains, a rugged wanderer named Deva faces severe wilderness elements to uncover a long-buried historic map, racing to protect his village from corporate greed.",
+  "desc": "Kalpana’s dream of becoming an astronaut seems impossible in a village that questions her ambitions. After marriage, Krishna learns what she longs for and quietly puts his own plans aside to help her pursue it.",
   "rel": "2026-11-20",
   "cert": "UA13+",
   "lang": "Tamil",
@@ -2630,7 +2635,18 @@
     "photo": "https://cdn.district.in/movies-assets/images/cinema/Shootout%20at%20Lokhandwala%20-HD-200x200-29b940f0-d10e-11f1-acc6-89081ea6118c.jpg"
    }
   ],
-  "ratings": []
+  "ratings": [
+   {
+    "by": "The Times of India",
+    "value": 3,
+    "base": 5
+   },
+   {
+    "by": "News18",
+    "value": 3,
+    "base": 5
+   }
+  ]
  },
  {
   "id": 211590,
@@ -2849,7 +2865,7 @@
   "name": "Hexed",
   "desc": "An awkward teenager discovers that what makes them different may actually be magical. As hidden powers emerge, they are drawn into a secret world of witches, magic and adventure that could change their life forever.",
   "rel": "2026-11-27",
-  "cert": "",
+  "cert": "UA13+",
   "lang": "English",
   "langs": [
    "English",
@@ -2859,7 +2875,7 @@
    "Animation",
    "Fantasy"
   ],
-  "dur": 0,
+  "dur": 103,
   "poster": "https://cdn.district.in/movies-assets/images/cinema/_Poster-3d026b00-6a07-11f1-8e99-437737a92329.jpg",
   "hori": "https://cdn.district.in/movies-assets/images/cinema/_Horizontal_Poster2-a88a0950-6a07-11f1-872a-7ff7dc91b0bb.jpg",
   "yt": "-FxuDpkOB3M",
@@ -2947,7 +2963,7 @@
   "name": "Gunmaaster G9",
   "desc": "A humble dairy farmer is forced into a deadly race against time when a ruthless gang threatens his loved ones, compelling him to unleash the dangerous side of himself he thought he had buried forever.",
   "rel": "2026-11-27",
-  "cert": "",
+  "cert": "A",
   "lang": "Hindi",
   "langs": [
    "Hindi"
@@ -2957,7 +2973,7 @@
    "Romance",
    "Thriller"
   ],
-  "dur": 157,
+  "dur": 142,
   "poster": "https://cdn.district.in/movies-assets/images/cinema/gum-master-G9-1287a910-df34-11f1-a060-bd63b5e9a502.jpg",
   "hori": "https://cdn.district.in/movies-assets/images/cinema/gummasgter--1eb46bb0-df34-11f1-b01d-698b20b21829.jpg",
   "yt": "uwL2o2GnCrg",
@@ -3159,7 +3175,7 @@
   "name": "Bala 369: Atajani Kaanche",
   "desc": "Leading a quiet life as a rural electrician, young Bala is thrust into a hilarious, magical adventure where uncanny events connect his ancestral secrets with his village's destiny, sparking unexpected peril.",
   "rel": "2026-11-27",
-  "cert": "",
+  "cert": "UA16+",
   "lang": "Telugu",
   "langs": [
    "Telugu"
@@ -3168,15 +3184,21 @@
    "Fantasy",
    "Comedy"
   ],
-  "dur": 0,
-  "poster": "https://cdn.district.in/movies-assets/images/cinema/bala-369-80ab4120-e328-11f1-98ba-55a70ae348a7.png",
-  "hori": "https://cdn.district.in/movies-assets/images/cinema/bala-369-hoir-88139de0-e328-11f1-8973-f52779986e62.jpg",
-  "yt": "MtGm4AyCZrk",
-  "trailers": {},
+  "dur": 128,
+  "poster": "https://cdn.district.in/movies-assets/images/cinema/bala-369%20(1)-10bb4e50-e8c8-11f1-845c-a1c28120b679.jpg",
+  "hori": "https://cdn.district.in/movies-assets/images/cinema/bala-369-hoir%20(2)-143f6c00-e8c8-11f1-a169-9b40ef661ce5.jpg",
+  "yt": "_CA3bgi9Dz0",
+  "trailers": {
+   "Telugu": "_CA3bgi9Dz0"
+  },
   "cast": [
    {
     "name": "Viva Harsha",
     "photo": "https://assetscdn1.paytm.com/images/cinema/MovieIcons/Cast/viva-harsha.jpg"
+   },
+   {
+    "name": "Arwin Tej",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/%20Bala%20369-a750da30-e5d3-11f1-9bc2-87fec6ea90ae.jpeg"
    },
    {
     "name": "Vennela Kishore",
@@ -3193,6 +3215,10 @@
    {
     "name": "Snehal Kamat",
     "photo": "https://assetscdn1.paytm.com/images/cinema/snehal-aad69e90-3ae1-11f0-aa9f-8fefdb33bbbf.jpg"
+   },
+   {
+    "name": "Ganesh Yadav",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/c-b3b73860-d594-11ef-bbff-d11e97b41bab.jpg"
    },
    {
     "name": "Vijay Kumar Kalivarapu",
@@ -3323,7 +3349,7 @@
   "name": "Focker In-Law",
   "desc": "The Focker family comedy returns as Greg Focker, now older and navigating life from the other side of the dinner table, faces fresh chaos when his son Henry’s engagement sparks a new wave of awkward in-law drama and generational clashes within the Byrnes-Focker clan.",
   "rel": "2026-11-27",
-  "cert": "",
+  "cert": "A",
   "lang": "English",
   "langs": [
    "English"
@@ -3332,7 +3358,7 @@
    "Comedy",
    "Drama"
   ],
-  "dur": 0,
+  "dur": 106,
   "poster": "https://cdn.district.in/movies-assets/images/cinema/Focker-In-Law_Poster-73b17490-3981-11f1-840e-63804c65ce25.jpg",
   "hori": "https://cdn.district.in/movies-assets/images/cinema/Focker-In-Law_Horizontal_Poster2-76721b30-3981-11f1-840e-63804c65ce25.jpg",
   "yt": "OyeLQQVqVFE",
@@ -3376,7 +3402,7 @@
   "name": "High",
   "desc": "Chasing different versions of a high, a group of young people get caught up in money, alcohol, risky bets and the fight for self-respect. When a sudden crime brings their paths together, every choice has a cost.",
   "rel": "2026-11-27",
-  "cert": "",
+  "cert": "UA16+",
   "lang": "Telugu",
   "langs": [
    "Telugu"
@@ -3385,11 +3411,13 @@
    "Drama",
    "Comedy"
   ],
-  "dur": 0,
+  "dur": 139,
   "poster": "https://cdn.district.in/movies-assets/images/cinema/high-615a3270-d99d-11f1-9f4c-3f8f90f89558.jpg",
   "hori": "https://cdn.district.in/movies-assets/images/cinema/high-hori-63cfc650-d99d-11f1-b8b8-85e585488a48.jpg",
-  "yt": "7G9KBtN5G5Q",
-  "trailers": {},
+  "yt": "6U-IodcShrw",
+  "trailers": {
+   "Telugu": "6U-IodcShrw"
+  },
   "cast": [
    {
     "name": "Sai Krishna",
@@ -3400,8 +3428,12 @@
     "photo": "https://cdn.district.in/movies-assets/images/cinema/Pallavi%20Dora-200x200-3b888960-d99e-11f1-a4d0-3fa62a348f87.jpg"
    },
    {
-    "name": " S Krishna",
-    "photo": "https://cdn.district.in/movies-assets/images/cinema/_S%20Krishna-200x200%20(1)-e0d725e0-be30-11f1-a1f4-af4390a3075d.jpg"
+    "name": "Ananya Sharma",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/cast-image-200x200%20-%202026-11-21T230800.324-5dd50350-e5d2-11f1-baeb-4d468817e680.png"
+   },
+   {
+    "name": "S Krishna",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/s%20k-b0b71f40-e5d2-11f1-a82a-17447374cb5a.jpeg"
    }
   ],
   "ratings": []
@@ -3551,7 +3583,7 @@
   "name": "You Can See Everything",
   "desc": "With Elizabeth Holmes weeks away from prison, Nathan Fielder and Lance Oppenheim begin documenting her daily life. Their access to the Theranos founder becomes a probing look at truth, deception and performance.",
   "rel": "2026-11-27",
-  "cert": "",
+  "cert": "A",
   "lang": "English",
   "langs": [
    "English"
@@ -3560,7 +3592,7 @@
    "Psychological",
    "Thriller"
   ],
-  "dur": 0,
+  "dur": 175,
   "poster": "https://cdn.district.in/movies-assets/images/cinema/you-can-4f48dda0-de63-11f1-bd4d-1bb3b2e29d22.jpg",
   "hori": "https://cdn.district.in/movies-assets/images/cinema/you-can-hori-4fb86cb0-de81-11f1-bb2a-59b767741fe8.jpg",
   "yt": "HvW_N5p1q44",
@@ -3698,7 +3730,7 @@
   "name": "Yeh Prem Mol Liya",
   "desc": "Ayushmann Khurrana and Sharvari headline Yeh Prem Mol Liya, a Sooraj Barjatya romantic family drama that brings timeless love, cherished relationships and heartfelt emotions to the big screen.",
   "rel": "2026-11-27",
-  "cert": "",
+  "cert": "UA13+",
   "lang": "Hindi",
   "langs": [
    "Hindi"
@@ -3708,7 +3740,7 @@
    "Family",
    "Romance"
   ],
-  "dur": 0,
+  "dur": 173,
   "poster": "https://cdn.district.in/movies-assets/images/cinema/yeh-prem-mol-liya-13ead270-e3dd-11f1-a7f9-e72675a58980.jpg",
   "hori": "https://cdn.district.in/movies-assets/images/cinema/yeh-prem-mol-lyaaa-05e09d40-e3dd-11f1-b068-97dbcfb43256.jpg",
   "yt": "vdhNar4uxm4",
@@ -3756,7 +3788,7 @@
   "name": "Miranda Warning",
   "desc": "When a mysterious crime shatters the quiet of a rural holiday home, an uncompromising cop navigates a maze of hidden motives, racing against a tight clock to catch a calculating killer before they escape.",
   "rel": "2026-11-27",
-  "cert": "",
+  "cert": "UA16+",
   "lang": "Marathi",
   "langs": [
    "Marathi"
@@ -3765,7 +3797,7 @@
    "Suspense",
    "Thriller"
   ],
-  "dur": 0,
+  "dur": 105,
   "poster": "https://cdn.district.in/movies-assets/images/cinema/miranda-warning-1ff55840-b8b5-11f1-8583-b75988d20951.jpg",
   "hori": "https://cdn.district.in/movies-assets/images/cinema/miranda-warning-6c01e1d0-e197-11f1-92f1-bd590c5e9e9a.jpg",
   "yt": "WuRrsTbSr1E",
@@ -3797,7 +3829,7 @@
   "name": "Cosmic Samson",
   "desc": "A pizza delivery agent gets an extraordinary twist to his routine when mysterious powers thrust him into a hidden fantasy world, setting him on a larger-than-life journey unlike anything he has known beyond his wildest dreams.",
   "rel": "2026-11-27",
-  "cert": "",
+  "cert": "UA16+",
   "lang": "Malayalam",
   "langs": [
    "Malayalam",
@@ -3811,15 +3843,41 @@
    "Superhero",
    "Adventure"
   ],
-  "dur": 0,
+  "dur": 122,
   "poster": "https://cdn.district.in/movies-assets/images/cinema/_Poster%20(10)-0f639ec0-a054-11f1-afbd-91ebfcef6075.jpg",
   "hori": "https://cdn.district.in/movies-assets/images/cinema/_Horizontal_Poster2%20(11)-159ffea0-a054-11f1-b098-f996f9cdd534.jpg",
-  "yt": "oUJG5qeNHJs",
-  "trailers": {},
+  "yt": "rpKyPayFISI",
+  "trailers": {
+   "Hindi": "Qr8b5WGdf-U",
+   "Telugu": "rpKyPayFISI",
+   "Tamil": "xfuNBsLOzYI",
+   "Kannada": "RDNZ8VkmKUk",
+   "Malayalam": "EA-a7RR-7DY"
+  },
   "cast": [
    {
     "name": "Sandeep Pradeep",
     "photo": "https://cdn.district.in/movies-assets/images/cinema/Sandeep%20Pradeep%20-0cbf4930-cc2e-11f0-b542-1124b1d575ec.png"
+   },
+   {
+    "name": "Riyaa Jithu",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/cast-image-200x200%20-%202026-11-24T095758.943-718e0a60-e7bf-11f1-ae92-17417c290ebd.png"
+   },
+   {
+    "name": "Anuraj O B",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/cast-image-200x200%20-%202026-11-24T095941.812-b91f44c0-e7bf-11f1-80bd-41b024496670.png"
+   },
+   {
+    "name": "Miya George",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/Miya%20George-4f4d51f0-61bb-11ee-83e8-038e1c9e99f4.jpg"
+   },
+   {
+    "name": "Alphonse Puthren",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/Alphonse%20Puthren%20Actor%20204x204-ba127d00-9907-11f0-b256-5d09f64dafc3.jpg"
+   },
+   {
+    "name": "Althaf Salim",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/Althafsalim-2554d360-c1cc-11ef-8ba8-c5ca47b54ab7.jpg"
    },
    {
     "name": "Abhijith Joseph",
@@ -3830,7 +3888,7 @@
  },
  {
   "id": 238020,
-  "name": "Dads Little Friend",
+  "name": "Dad's Little Friend",
   "desc": "From silly squabbles to shared laughter, a father and daughter find their rhythm through everyday ups and downs, celebrating the little moments that make their bond one of a kind and turn each day into a new memory.",
   "rel": "2026-11-27",
   "cert": "",
@@ -3842,11 +3900,13 @@
    "Family",
    "Drama"
   ],
-  "dur": 0,
+  "dur": 148,
   "poster": "https://cdn.district.in/movies-assets/images/cinema/dads-little-frinds-14ca4470-d35f-11f1-b23f-83f56b1fe8b9.jpg",
   "hori": "https://cdn.district.in/movies-assets/images/cinema/dads-little-5db12080-d690-11f1-b001-d96c14112f54.jpg",
-  "yt": null,
-  "trailers": {},
+  "yt": "mvQ-9YuHXa4",
+  "trailers": {
+   "Telugu": "mvQ-9YuHXa4"
+  },
   "cast": [
    {
     "name": "Rajath Raghav",
@@ -3868,7 +3928,7 @@
   "name": "Tibro",
   "desc": "Packed with relentless action, suspense, and emotional depth, this Assamese thriller follows debutant leads Zulfi Shaikh and Preety Kongana through a high-stakes web of confrontation, loyalty, and survival on the big screen.",
   "rel": "2026-11-27",
-  "cert": "",
+  "cert": "A",
   "lang": "Assamese",
   "langs": [
    "Assamese"
@@ -3877,7 +3937,7 @@
    "Action",
    "Thriller"
   ],
-  "dur": 0,
+  "dur": 105,
   "poster": "https://cdn.district.in/movies-assets/images/cinema/tibro-f322e6c0-e40b-11f1-a5da-79b7e9132ab6.jpg",
   "hori": "https://cdn.district.in/movies-assets/images/cinema/tibro-cover-02d378f0-e40c-11f1-a3e0-e35c792eae8d.jpg",
   "yt": "cW2JMnloP_s",
@@ -3896,6 +3956,2039 @@
    {
     "name": "Abrar Hasib Shaikh",
     "photo": "https://cdn.district.in/movies-assets/images/cinema/Aa%20Director-a9820640-e40b-11f1-9df7-a5d768c65b5c.png"
+   }
+  ],
+  "ratings": []
+ },
+ {
+  "id": 227340,
+  "name": "Paper Tiger",
+  "desc": "Two brothers chasing the American dream find themselves trapped in an escalating web of crime and violence. As ambition gives way to paranoia, family bonds are tested in a tense story where every decision carries devastating consequences.",
+  "rel": "2026-11-27",
+  "cert": "A",
+  "lang": "English",
+  "langs": [
+   "English"
+  ],
+  "genre": [
+   "Crime",
+   "Drama",
+   "Thriller"
+  ],
+  "dur": 116,
+  "poster": "https://cdn.district.in/movies-assets/images/cinema/paper-tiger-5cbd0f50-c6f4-11f1-9f5a-31dc68fc4ade.jpg",
+  "hori": "https://cdn.district.in/movies-assets/images/cinema/_Horizontal_Poster2%20(26)-a0c71380-79ec-11f1-87c6-dfb080b0c4f7.jpg",
+  "yt": "mRv8XsJ1QaM",
+  "trailers": {
+   "English": "MLwTyQOhBkw"
+  },
+  "cast": [
+   {
+    "name": "Adam Driver",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/Crew/adam-driver.jpg"
+   },
+   {
+    "name": "Scarlett Johansson",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/MovieIcons/Cast/Scarlett-Johansson.jpg"
+   },
+   {
+    "name": "Miles Teller",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/Miles-Teller-48850d91-3397-4807-90d7-3dc1cc1c8ab1.jpg"
+   },
+   {
+    "name": "James Gray",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/James%20Gray_1_img_director-885af7f0-7aad-11f1-bd1c-fb71ed3d0611.png"
+   }
+  ],
+  "ratings": []
+ },
+ {
+  "id": 227321,
+  "name": "Victorian Psycho",
+  "desc": "Winifred Notty seems like the perfect governess for an isolated Victorian estate, but her unsettling behaviour soon gives way to a string of mysterious disappearances. The deeper she settles in, the darker the manor becomes.",
+  "rel": "2026-09-25",
+  "cert": "A",
+  "lang": "English",
+  "langs": [
+   "English"
+  ],
+  "genre": [
+   "Psychological Thriller",
+   "Horror"
+  ],
+  "dur": 102,
+  "poster": "https://cdn.district.in/movies-assets/images/cinema/vicorian-phuycho%20(1)-b1aa7f80-b7e9-11f1-ae38-45e624928efa.jpg",
+  "hori": "https://cdn.district.in/movies-assets/images/cinema/hori-412d07e0-b7e5-11f1-a3ec-3de2c9d9f6e5.jpg",
+  "yt": "ZGNkFvzx5X4",
+  "trailers": {
+   "English": "ZGNkFvzx5X4"
+  },
+  "cast": [
+   {
+    "name": "Jason Isaacs",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/Jason-Isaacs_cast-987d32eb-8950-40fe-8693-4074afd0099e.jpg"
+   },
+   {
+    "name": "Maika Monroe",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/malika_ki9zhb-fa7d3ea0-0dd2-11ef-9a9d-7f84e7223380.jpg"
+   },
+   {
+    "name": "Thomasin Mckenzie ",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/Thomasin-McKenzie-60359094-630e-4570-aa03-665c513b2ef6.jpg"
+   },
+   {
+    "name": "Zachary Wigon",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/_Zachary-Wigon-8a8fc960-7f7b-11f1-8fdf-17af3e525931.jpg"
+   }
+  ],
+  "ratings": []
+ },
+ {
+  "id": 240496,
+  "name": "Modern Missamma",
+  "desc": "Looking to settle down, site engineer Gowtham meets Viha, who wants nothing to do with marriage. As he uncovers the reason behind her stand, Gowtham's reaction and their evolving dynamic turn into a lively romantic tussle.",
+  "rel": "2026-11-27",
+  "cert": "UA13+",
+  "lang": "Telugu",
+  "langs": [
+   "Telugu"
+  ],
+  "genre": [
+   "Romance",
+   "Comedy",
+   "Drama"
+  ],
+  "dur": 122,
+  "poster": "https://cdn.district.in/movies-assets/images/cinema/modern-poster-e36705a0-e80b-11f1-8682-3fbba07625b4.jpg",
+  "hori": "https://cdn.district.in/movies-assets/images/cinema/modern-missama-e678b270-e80b-11f1-b6ed-573dff51d221.jpg",
+  "yt": "uz2bfosI8mM",
+  "trailers": {
+   "Telugu": "uz2bfosI8mM"
+  },
+  "cast": [
+   {
+    "name": "Harsha Narra",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/Harsha-Narra-d38b3720-3017-11ec-b756-b31087b200ec.jpg"
+   },
+   {
+    "name": "Tanmai Kushi",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/Tanmai%20Kushi-351d5cc0-2fdd-11f0-b426-a50671acfc24.jpg"
+   },
+   {
+    "name": "M Sai Baba",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/M.%20Sai%20Baba%20%20director%20204x204.jpg-e3aaf720-e8f5-11f1-bfaa-ad3b26a60f3b.jpeg"
+   }
+  ],
+  "ratings": []
+ },
+ {
+  "id": 235370,
+  "name": "Aadi Anant",
+  "desc": "A heartfelt Marathi film celebrating the bond between two generations, Aadi Anant explores love, companionship and shared memories, capturing the joys and complexities of family and the relationships that make life special.",
+  "rel": "2026-11-12",
+  "cert": "UA13+",
+  "lang": "Marathi",
+  "langs": [
+   "Marathi"
+  ],
+  "genre": [
+   "Family",
+   "Drama"
+  ],
+  "dur": 142,
+  "poster": "https://cdn.district.in/movies-assets/images/cinema/_Poster-0f1f7740-c179-11f1-8cea-dd70f0156b3c.jpg",
+  "hori": "https://cdn.district.in/movies-assets/images/cinema/_Horizontal_Poster2-0d2f6710-c179-11f1-9a4f-a571ef28fa39.jpg",
+  "yt": "DqLW3HNwqgs",
+  "trailers": {
+   "Marathi": "DqLW3HNwqgs"
+  },
+  "cast": [
+   {
+    "name": "Ashok Saraf",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/ashok-saraf-1d9c40b4-2c37-42c1-9d74-56e794d2b121.jpg"
+   },
+   {
+    "name": "Sankarshan Karhade",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/Sankarshan%20Karhade-200x200-4c234720-c179-11f1-90d3-a72ec87bb441.jpg"
+   },
+   {
+    "name": "Sakhi Gokhale",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/Stills/Whats-up-lagna/cast/sakhi-gokhale.jpg"
+   },
+   {
+    "name": "Kavita Lad",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/Stills/Cast/Kavita-Lad.jpg"
+   },
+   {
+    "name": "Vaidehi Parshurami",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/Vaidehi%20Parshurami-60793210-b84e-11ef-b2e6-3b922ebbcf80.jpg"
+   },
+   {
+    "name": " Mahesh Limaye",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/_Mahesh%20Limaye-200x200-986a1a50-c179-11f1-be6a-052d8dff593f.jpg"
+   }
+  ],
+  "ratings": []
+ },
+ {
+  "id": 240520,
+  "name": "Aloochana",
+  "desc": "Bound by decades of camaraderie, five retired friends Rama Rao, Ranga Rao, Nageswara Rao, Kantha Rao, and Venkateswara Rao navigate personal crises together, including a near-death scare and paralysis, rediscovering joy.",
+  "rel": "2026-11-27",
+  "cert": "UA13+",
+  "lang": "Telugu",
+  "langs": [
+   "Telugu"
+  ],
+  "genre": [
+   "Family",
+   "Drama"
+  ],
+  "dur": 152,
+  "poster": "https://cdn.district.in/movies-assets/images/cinema/alochna-b6bed500-e80b-11f1-a993-a7356dcab3fd.jpg",
+  "hori": "https://cdn.district.in/movies-assets/images/cinema/alochna-hori-b919dc00-e80b-11f1-b33d-ed30fb7708a9.jpg",
+  "yt": "encHWvzDRDk",
+  "trailers": {
+   "Telugu": "encHWvzDRDk"
+  },
+  "cast": [
+   {
+    "name": "G. V. Narayana Rao",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/cast-image-200x200%20-%202026-11-24T133737.261-225a3850-e7de-11f1-b756-af9d8eac9fe6.png"
+   },
+   {
+    "name": "Narsimha Raju",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/cast-image-200x200%20-%202026-11-24T133838.975-4704f820-e7de-11f1-b756-af9d8eac9fe6.png"
+   },
+   {
+    "name": "Prasad Babu",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/cast-image-200x200%20-%202026-11-24T134249.361-d9d559b0-e7de-11f1-b6aa-f7b963a99a30.png"
+   },
+   {
+    "name": "Surender Chaacha",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/Aa%20Director-88df87f0-e7df-11f1-80bd-41b024496670.png"
+   }
+  ],
+  "ratings": []
+ },
+ {
+  "id": 160252,
+  "name": "Desamuduru (2007)",
+  "desc": "Crime reporter Bala Govind lands in trouble after crossing a gangster's son. Sent to Manali, he falls for Vaishali, a young sanyasini, but her abduction brings him face-to-face with a dangerous past.",
+  "rel": "2007-01-12",
+  "cert": "UA",
+  "lang": "Telugu",
+  "langs": [
+   "Telugu"
+  ],
+  "genre": [
+   "Action",
+   "Romance",
+   "Drama"
+  ],
+  "dur": 175,
+  "poster": "https://cdn.district.in/movies-assets/images/cinema/deshamuduru-efd46680-e715-11f1-8e6c-c938018a3bef.jpg",
+  "hori": "https://cdn.district.in/movies-assets/images/cinema/deshu-hori-f21d4510-e715-11f1-ac5d-0f729ecaca65.jpg",
+  "yt": "MzBT8tzi4m8",
+  "trailers": {
+   "Telugu": "MzBT8tzi4m8"
+  },
+  "cast": [
+   {
+    "name": "Allu Arjun",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/alli-f9654580-9ae7-11ed-a04b-13c554b2cc84.jpg"
+   },
+   {
+    "name": "Hansika Motwani",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/harsika-ea445980-4ed2-11ed-af77-69b83a78be71.jpg"
+   },
+   {
+    "name": "Pradeep Rawat",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/Stills/Angel/Cast/pradeep-rawat.jpg"
+   },
+   {
+    "name": "Subbaraju",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/subbaraju-ba39c1a0-f8d2-11eb-9a15-f50bfa78ba7f.png"
+   },
+   {
+    "name": "Kovai Sarala",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/Kovai-Sarala-dec7ecbf-b38e-4e44-8513-8dbff017575a.jpg"
+   },
+   {
+    "name": "Raja Ravindra",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/raja-0a001040-f86f-11f0-8956-891bcc5f254c.jpg"
+   },
+   {
+    "name": "Jeeva",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/jeeva-3f3b3cf0-2f75-11ee-9e01-394e3ac5a059.jpg"
+   },
+   {
+    "name": "Ajay",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/Stills/Hello/cast/Ajay.jpg"
+   }
+  ],
+  "ratings": []
+ },
+ {
+  "id": 187151,
+  "name": "The Odyssey",
+  "desc": "The story follows Odysseus on his epic journey home after the Trojan War, highlighting his encounters with Polyphemus, the Sirens, and Circe, culminating in a heartfelt reunion with his wife, Penelope.",
+  "rel": "2026-07-17",
+  "cert": "A",
+  "lang": "English",
+  "langs": [
+   "English",
+   "Hindi",
+   "Tamil",
+   "Telugu"
+  ],
+  "genre": [
+   "Epic",
+   "Adventure"
+  ],
+  "dur": 175,
+  "poster": "https://cdn.district.in/movies-assets/images/cinema/THe-odyssey-poster-f81c2bf0-4852-11f1-ae93-11b250c87b8a.jpg",
+  "hori": "https://cdn.district.in/movies-assets/images/cinema/The-Odyssey-fc2be7d0-4852-11f1-ae93-11b250c87b8a.jpg",
+  "yt": "lpY4FFSvwG8",
+  "trailers": {
+   "English": "gzp52agPIrQ",
+   "Hindi": "0Yq_FsMuP8U",
+   "Telugu": "lpY4FFSvwG8",
+   "Tamil": "JLEDwlSZcAI"
+  },
+  "cast": [
+   {
+    "name": "Matt Damon",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/matt-b6930d20-9a13-11ed-a04b-13c554b2cc84.jpg"
+   },
+   {
+    "name": "Tom Holland",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/Tom%20Holland-509db340-7fb0-11f1-8f71-239a2a144eca.jpg"
+   },
+   {
+    "name": "Anne Hathaway",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/MovieIcons/Cast/Anne-Hathaway.jpg"
+   },
+   {
+    "name": "Robert Pattinson",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/Robert-Pattinson-c8c02e5c-5214-4270-a393-97c11b7c85d6.jpg"
+   },
+   {
+    "name": "Lupita Nyong'o",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/Stills/Star-Wars-The-Last-Jedi/cast/Lupita-Nyong'o.jpg"
+   },
+   {
+    "name": "Charlize Theron",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/charle-1895a7d0-9ae6-11ed-a04b-13c554b2cc84.jpg"
+   },
+   {
+    "name": "Jon Bernthal",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/john%20bernthal-672daee0-812b-11f1-a6db-f5b3ad6242ac.jpg"
+   },
+   {
+    "name": "Zendaya",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/Zendya-a37ac700-812d-11f1-954a-618691888a39.jpg"
+   }
+  ],
+  "ratings": [
+   {
+    "by": "Bollywood Hungama News Network",
+    "value": 4.5,
+    "base": 5
+   },
+   {
+    "by": "The Times of India",
+    "value": 4.5,
+    "base": 5
+   },
+   {
+    "by": "India Today",
+    "value": 4.5,
+    "base": 5
+   },
+   {
+    "by": "The Indian Express",
+    "value": 4,
+    "base": 5
+   },
+   {
+    "by": "Rediff",
+    "value": 3.5,
+    "base": 5
+   },
+   {
+    "by": "NDTV",
+    "value": 4,
+    "base": 5
+   },
+   {
+    "by": "News18",
+    "value": 4.5,
+    "base": 5
+   },
+   {
+    "by": "Pinkvilla",
+    "value": 3.5,
+    "base": 5
+   },
+   {
+    "by": "Firstpost",
+    "value": 4,
+    "base": 5
+   }
+  ]
+ },
+ {
+  "id": 234558,
+  "name": "Appakutty",
+  "desc": "Driven by an unbreakable protective bond, a devoted dad navigates a high-stakes underworld of betrayal and conflict after sinister forces endanger his daughter's life, fighting fiercely to keep her safe.",
+  "rel": "2026-11-20",
+  "cert": "UA16+",
+  "lang": "Tamil",
+  "langs": [
+   "Tamil"
+  ],
+  "genre": [
+   "Family",
+   "Drama",
+   "Action"
+  ],
+  "dur": 134,
+  "poster": "https://cdn.district.in/movies-assets/images/cinema/appakutty-79303820-df35-11f1-87b9-a55c124cd11b.jpg",
+  "hori": "https://cdn.district.in/movies-assets/images/cinema/appy-hori-7c3561d0-df35-11f1-b01d-698b20b21829.jpg",
+  "yt": "mm55UVZ0AxM",
+  "trailers": {
+   "Tamil": "mm55UVZ0AxM"
+  },
+  "cast": [
+   {
+    "name": "Vijay Antony",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/Vijay-Antony-077b0c57-fa2e-4d3b-b542-ee2d4c9eb3ae.jpg"
+   },
+   {
+    "name": "Preethi Asrani",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/Preethi-Asrani-44bfa71e-8307-4065-bd40-3e9b803c248c.jpg"
+   },
+   {
+    "name": "Bhagavathi Perumal",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/340x340_06-a1c9aef0-9cf3-11ef-97fd-4b8b3efae12b.jpg"
+   },
+   {
+    "name": "Vettai Muthukumar",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/Vettai%20muthukumar-2b8410c0-6497-11f0-b49e-0daac2dae3b7.png"
+   },
+   {
+    "name": "Jenson Diwakar",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/Jenson%20Diwakar-8caef540-dcab-11f0-a35e-0109255d0cab.jpg"
+   },
+   {
+    "name": "Sreeja Ravi",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/SreejaRavi-c955f350-89f9-11ef-80ee-5d6ff5e29b7e.jpg"
+   },
+   {
+    "name": "Praveena",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/Actress%20Praveena-dfee4900-30ea-11ee-b34d-05fa8644d6a7.jpg"
+   },
+   {
+    "name": "Mu. Maran",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/Mu.%20Maran-200x200-9790f220-bb07-11f1-9952-abf4e2dda703.jpg"
+   }
+  ],
+  "ratings": []
+ },
+ {
+  "id": 238848,
+  "name": "Hail Mary",
+  "desc": "In Kochi, an ordinary school bus driver named Madhu stands on the brink of a peaceful new life with Annie and her daughter Hanna until a buried incident from the past resurfaces and turns their quiet world upside down.",
+  "rel": "2026-11-26",
+  "cert": "UA16+",
+  "lang": "Malayalam",
+  "langs": [
+   "Malayalam"
+  ],
+  "genre": [
+   "Action",
+   "Drama"
+  ],
+  "dur": 152,
+  "poster": "https://cdn.district.in/movies-assets/images/cinema/hail-marry-84461900-dd73-11f1-8822-917ecbbfb2f3.jpg",
+  "hori": "https://cdn.district.in/movies-assets/images/cinema/hail-merry-cover-6fe45420-e892-11f1-b6ed-573dff51d221.jpg",
+  "yt": "MeYJ38OCXjs",
+  "trailers": {
+   "Malayalam": "MeYJ38OCXjs"
+  },
+  "cast": [
+   {
+    "name": "Kunchacko Boban",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/Kunchacko-Boban-ed0ea550-9185-11eb-b324-e3ae738e1ebb.jpg"
+   },
+   {
+    "name": "Suraj Venjaramoodu",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/cast-image-200x200%20-%202026-10-09T195033.123-a7919470-c3ec-11f1-b658-459f070417ac.png"
+   },
+   {
+    "name": "Vinay Forrt",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/Vinay%20Forrt-d03159e0-a014-11ef-b248-517fddcb4be4.jpg"
+   },
+   {
+    "name": "Suhasini Maniratnam",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/Stills/Okkadu-Migiladu/Cast/Suhasini-Maniratnam.jpg"
+   },
+   {
+    "name": "Anu Sithara",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/Anu-Sithara-a1fc30e0-a084-11ed-9ab5-f16b48b45b4e.jpg"
+   },
+   {
+    "name": "Hakkim Shah",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/cast-image-200x200%20-%202026-10-09T185825.353-5a91fcc0-c3e5-11f1-98ba-29ea91f8913c.png"
+   },
+   {
+    "name": "Kavya Ramachandran",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/cast-image-200x200%20-%202026-11-23T122504.799-d2f5cf50-e70a-11f1-92e9-855822977114.png"
+   },
+   {
+    "name": "Srikant Murali",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/cast-image-200x200%20-%202026-11-23T122547.374-ec9b83a0-e70a-11f1-af48-29008b8a70de.png"
+   }
+  ],
+  "ratings": []
+ },
+ {
+  "id": 196977,
+  "name": "Bhogi",
+  "desc": "Set along the North Telangana–Maharashtra border in the late 1960s, Bhogi stars Sharwanand, Anupama Parameswaran and Dimple Hayathi in a period drama where hidden truths emerge from a world shaped by conflict, courage and change.",
+  "rel": "2026-11-27",
+  "cert": "A",
+  "lang": "Telugu",
+  "langs": [
+   "Telugu"
+  ],
+  "genre": [
+   "Period",
+   "Drama",
+   "Action"
+  ],
+  "dur": 154,
+  "poster": "https://cdn.district.in/movies-assets/images/cinema/Bhogi-251075c0-1316-11f1-9659-cde28a068bb0.jpg",
+  "hori": "https://cdn.district.in/movies-assets/images/cinema/Bhogi_Horizontal_Poster2-a74a6ba0-c0b2-11f1-8a20-e9393ed0fe99.jpg",
+  "yt": "dWOYaZ2gb9I",
+  "trailers": {
+   "Telugu": "dWOYaZ2gb9I"
+  },
+  "cast": [
+   {
+    "name": "Sharwanand",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/Sharwanand-820f0934-564a-4159-8d44-c09ab996af61.jpg"
+   },
+   {
+    "name": "Anupama Parameswaran",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/Anupama2-a86adfd0-7cfa-11f0-8682-13bafe896827.jpg"
+   },
+   {
+    "name": "Dimple Hayati",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/dimple_1672473216770-3eac1ea0-b8cc-11ed-9734-21a090ba7d0b.jpg"
+   },
+   {
+    "name": "Sharath Lohitashwa",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/Sharath-Lohitashwa-Bazaar-feeaafe9-281b-4e0a-ad1e-bed0b997cb29.jpg"
+   },
+   {
+    "name": "Avinash",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/Avinash-86655850-834a-11ec-b064-2d4d645ed62a.jpg"
+   },
+   {
+    "name": "Aadukalam Naren",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/Adukaalm%20narren%20200-f1b03e60-a8e2-11f0-b470-dfc02c9dc819.jpg"
+   },
+   {
+    "name": "Rohit Pathak",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/Rohit-c2515230-b40c-11ed-aa36-cbe76ed712a2.jpg"
+   },
+   {
+    "name": "Dayanand Reddy",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/daya-3844b9f0-f31e-11ed-a47a-ddf71bafc398.jpg"
+   }
+  ],
+  "ratings": []
+ },
+ {
+  "id": 239787,
+  "name": "Minnum Oar Iravu",
+  "desc": "When Kathir and four friends pocket gold from a mysterious car crash, their greed triggers a lethal manhunt. As the group is picked off one by one, Kathir races against dawn to unmask a killer who knows too much.",
+  "rel": "2026-11-27",
+  "cert": "UA16+",
+  "lang": "Tamil",
+  "langs": [
+   "Tamil"
+  ],
+  "genre": [
+   "Survival",
+   "Thriller"
+  ],
+  "dur": 109,
+  "poster": "https://cdn.district.in/movies-assets/images/cinema/minmumn-oar-1ca3e270-e32a-11f1-8c46-d33eb84fe5ca.png",
+  "hori": "https://cdn.district.in/movies-assets/images/cinema/minnum-oruu-hori-2538d850-e32a-11f1-9b65-efb011ac76ee.jpg",
+  "yt": "wL3v1rvh1z4",
+  "trailers": {
+   "Tamil": "wL3v1rvh1z4"
+  },
+  "cast": [
+   {
+    "name": "Inigo Prabhakaran ",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/Inigo%20Prabhakaran-fb0f8e80-92a3-11ef-b907-a19bf42cde25.jpg"
+   },
+   {
+    "name": "Anjukrishna Ashok",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/cast-image-200x200%20-%202026-11-17T162034.462-c23e1bd0-e274-11f1-aaf2-139319e5e9fa.png"
+   },
+   {
+    "name": "Subramaniya Siva",
+    "photo": "https://b.zmtcdn.com/data/edition_assets/17803842181818299.jpg"
+   },
+   {
+    "name": "Madhan Dhakshinamoorthy",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/cast-image-200x200%20-%202026-11-17T162318.212-25ea9e60-e275-11f1-a065-315356649e3a.png"
+   },
+   {
+    "name": "Saravanan Shakthi ",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/cast-image-200x200%20-%202026-11-17T162823.168-d43dffc0-e275-11f1-a065-315356649e3a.png"
+   },
+   {
+    "name": "Rajan Ree",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/cast-image-200x200%20-%202026-11-17T162917.132-f69cd3c0-e275-11f1-99d7-9b6748397903.png"
+   },
+   {
+    "name": "Sathya S",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/cast-image-200x200%20-%202026-11-18T110057.552-61cfbef0-e311-11f1-9aa0-0b7646c762c0.png"
+   },
+   {
+    "name": "Sivaprabhu Selvaraj",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/cast-image-200x200%20-%202026-11-17T163038.011-223234d0-e276-11f1-8cc9-a5a3064e5221.png"
+   }
+  ],
+  "ratings": []
+ },
+ {
+  "id": 151933,
+  "name": "Vinnaithaandi Varuvaayaa (2010)",
+  "desc": "Karthik, an aspiring assistant director, experiences the ups and downs of romance when he falls in love with Jessie, a conservative Christian, who only wants to be friends.",
+  "rel": "2010-02-26",
+  "cert": "UA",
+  "lang": "Tamil",
+  "langs": [
+   "Tamil"
+  ],
+  "genre": [
+   "Drama",
+   "Romantic"
+  ],
+  "dur": 165,
+  "poster": "https://cdn.district.in/movies-assets/images/cinema/Vinnaithaandi--608x800-575930e0-9157-11ef-b907-a19bf42cde25.jpg",
+  "hori": "https://cdn.district.in/movies-assets/images/cinema/Vinnaithaandi-Varuvaayaa-(2010)-590fc860-29a3-11f0-995a-4df416b5a3bd.jpg",
+  "yt": "F2mVPtton3Y",
+  "trailers": {
+   "Tamil": "F2mVPtton3Y"
+  },
+  "cast": [
+   {
+    "name": "Silambarasan T. R.",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/silambarasan-7f072e60-330a-11ed-993a-9f9c7f44fc0f.jpg"
+   },
+   {
+    "name": "Trisha Krishnan",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/trisha-15191e80-e414-11ed-8b83-8735af6d695b.jpg"
+   },
+   {
+    "name": "Gautham Vasudev Menon",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/s-308c0f70-e474-11f0-b0a0-4f38f481ccee.jpg"
+   }
+  ],
+  "ratings": []
+ },
+ {
+  "id": 240405,
+  "name": "Thiruvilaiyadal (1965)",
+  "desc": "When Lord Shiva awards the sacred Mango of Wisdom to Vinayaka, a hurt Murugan retreats to Palani Hill until Goddess Parvati recounts Shiva's divine earthly games to reveal his cosmic wisdom and reunite their family.",
+  "rel": "1965-07-13",
+  "cert": "U",
+  "lang": "Tamil",
+  "langs": [
+   "Tamil"
+  ],
+  "genre": [
+   "Mythological",
+   "Drama"
+  ],
+  "dur": 154,
+  "poster": "https://cdn.district.in/movies-assets/images/cinema/thiruvilaiyadal-6ae43430-e726-11f1-bb38-3bb6bd525cf3.jpg",
+  "hori": "https://cdn.district.in/movies-assets/images/cinema/thriuviai9yadala--713fdbe0-e726-11f1-af48-29008b8a70de.jpg",
+  "yt": "nSJ84u_4A_I",
+  "trailers": {
+   "Tamil": "nSJ84u_4A_I"
+  },
+  "cast": [
+   {
+    "name": "T. S. Balaiah",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/cast-image-200x200%20-%202026-11-23T140608.556-f2b02ee0-e718-11f1-95ec-9fb3840fdf17.png"
+   },
+   {
+    "name": "Radhakrishnan M",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/cast-image-200x200%20-%202026-11-23T140653.722-0e62f140-e719-11f1-9511-49ebe1ac137b.png"
+   },
+   {
+    "name": "A P Nagarajan",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/cast-image-200x200%20-%202026-11-23T140726.850-2517a020-e719-11f1-ac5d-0f729ecaca65.png"
+   }
+  ],
+  "ratings": []
+ },
+ {
+  "id": 239596,
+  "name": "Heat City Antarpath: Chapter One",
+  "desc": "When a ruthless international crime cartel targets his world, affluent trader Veer Madhvani teams up with a rogue intelligence operative, risking his fortune and survival in a covert battle to protect India.",
+  "rel": "2026-11-20",
+  "cert": "A",
+  "lang": "Hindi",
+  "langs": [
+   "Hindi",
+   "Hebrew"
+  ],
+  "genre": [
+   "Action",
+   "Thriller"
+  ],
+  "dur": 122,
+  "poster": "https://cdn.district.in/movies-assets/images/cinema/heat-city-%20(1)-b6b9a5f0-e25a-11f1-93af-77713353362c.png",
+  "hori": "https://cdn.district.in/movies-assets/images/cinema/heat-city-hori%20(1)-b96a1ff0-e25a-11f1-b573-9316bfc21966.jpg",
+  "yt": "ENR6Id2w0Dc",
+  "trailers": {
+   "Hindi": "ENR6Id2w0Dc"
+  },
+  "cast": [
+   {
+    "name": "Chirag Manish Trivedi",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/cast-image-200x200%20-%202026-11-16T124833.677-f6849b40-e18d-11f1-ad8c-bff1a7c79974.png"
+   },
+   {
+    "name": "Muni Jha",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/Muni%20Jha-f4c157d0-0e20-11f1-99ab-45fb55c84ebd.jpg"
+   },
+   {
+    "name": "Piyush Patil",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/cast-image-200x200%20-%202026-11-16T125049.890-49a12820-e18e-11f1-b619-af8f08394c62.png"
+   },
+   {
+    "name": "Taj Sethi",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/cast-image-200x200%20-%202026-11-16T125239.304-8382f780-e18e-11f1-8f10-c38eb03618f1.png"
+   },
+   {
+    "name": "Vihaan Chaoudhary",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/cast-image-200x200%20-%202026-11-16T135117.005-b6dce570-e196-11f1-916e-1798a45d5fbe.png"
+   },
+   {
+    "name": "Jalak Motiwala",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/cast-image-200x200%20-%202026-11-16T135159.945-d4ed6df0-e196-11f1-a7a7-8de13b0e1f25.png"
+   },
+   {
+    "name": "Puja Joseph",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/cast-image-200x200%20-%202026-11-16T135259.295-f398d6e0-e196-11f1-ac03-7fb1e53efc45.png"
+   },
+   {
+    "name": "Saachi Surve",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/cast-image-200x200%20-%202026-11-16T135411.166-1cb34ce0-e197-11f1-b167-5ba6743e1fdf.png"
+   }
+  ],
+  "ratings": []
+ },
+ {
+  "id": 240569,
+  "name": "Dholi",
+  "desc": "The first Garhwali film to win a National Award. In a village where the dhol is sacred but its players face caste prejudice, young Jamandas masters the drum, rises to national fame and returns home to teach his people.",
+  "rel": "2026-11-27",
+  "cert": "U",
+  "lang": "Garhwali",
+  "langs": [
+   "Garhwali"
+  ],
+  "genre": [
+   "Social",
+   "Drama"
+  ],
+  "dur": 86,
+  "poster": "https://cdn.district.in/movies-assets/images/cinema/dholi-poster-fcca2f40-e8a6-11f1-b6d3-0f233bee5b9b.jpg",
+  "hori": "https://cdn.district.in/movies-assets/images/cinema/dholi-cover-facefb80-e8a6-11f1-a169-9b40ef661ce5.jpg",
+  "yt": "aFmVo7OWZWA",
+  "trailers": {
+   "Garhwali": "aFmVo7OWZWA"
+  },
+  "cast": [
+   {
+    "name": "Mohit Ghildiyal",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/Screenshot%202026-11-25%20at%202.40.28%E2%80%AFPM-HD-200x200%20(1)-af6bc600-e8b0-11f1-a169-9b40ef661ce5.jpg"
+   },
+   {
+    "name": "Ramesh Naudiyal",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/Screenshot%202026-11-25%20at%202.46.42%E2%80%AFPM-HD-200x200-1fb420b0-e8b1-11f1-b72f-9b145e2e3aa0.jpg"
+   },
+   {
+    "name": "Deepa Deopa Rawat",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/Screenshot%202026-11-25%20at%202.46.46%E2%80%AFPM-HD-200x200-373e6f10-e8b1-11f1-860f-ad2e9c2657e9.jpg"
+   },
+   {
+    "name": "Sonia Nautiyal Gairola",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/Screenshot%202026-11-25%20at%202.46.51%E2%80%AFPM-HD-200x200-5301ac30-e8b1-11f1-8e18-a941d4ba2c92.jpg"
+   },
+   {
+    "name": "Satish Dhaulakhandi",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/Screenshot%202026-11-25%20at%202.46.55%E2%80%AFPM-HD-200x200-6da43710-e8b1-11f1-98f1-81a9c2da5ca0.jpg"
+   },
+   {
+    "name": "Dinesh P. Bhonsle",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/Screenshot%202026-11-25%20at%202.47.01%E2%80%AFPM-HD-200x200-8813a400-e8b1-11f1-b6d3-0f233bee5b9b.jpg"
+   }
+  ],
+  "ratings": []
+ },
+ {
+  "id": 194537,
+  "name": "Spider-Man: Brand New Day",
+  "desc": "Four years after No Way Home, Peter lives alone, erased from the lives of those he loves. Fully devoted to protecting New York, mounting pressure triggers a physical evolution that threatens his existence as a powerful new threat emerges.",
+  "rel": "2026-07-30",
+  "cert": "UA13+",
+  "lang": "English",
+  "langs": [
+   "English",
+   "Hindi",
+   "Tamil",
+   "Telugu",
+   "Malayalam",
+   "Kannada"
+  ],
+  "genre": [
+   "Superhero",
+   "Action",
+   "Adventure"
+  ],
+  "dur": 145,
+  "poster": "https://cdn.district.in/movies-assets/images/cinema/image-(29)-598ac6b0-6a24-11f1-8579-1756095b1930.jpg",
+  "hori": "https://cdn.district.in/movies-assets/images/cinema/Horizontal-Spider-Man-e54dc360-22c0-11f1-8a01-2f0d4e0eb1bd.jpg",
+  "yt": "30VDshAHMLY",
+  "trailers": {
+   "English": "lE2QTE64r0w",
+   "Hindi": "kwxRLGf4WVY",
+   "Telugu": "30VDshAHMLY",
+   "Kannada": "wtpxAkV1VJY",
+   "Malayalam": "hS6A43ifCLk",
+   "Tamil": "O4tsI1CpNPw"
+  },
+  "cast": [
+   {
+    "name": "Tom Holland",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/Tom%20Holland-509db340-7fb0-11f1-8f71-239a2a144eca.jpg"
+   },
+   {
+    "name": "Zendaya",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/Zendya-a37ac700-812d-11f1-954a-618691888a39.jpg"
+   },
+   {
+    "name": "Mark Ruffalo",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/Mark_Ruffalo-ef04eb00-e410-11ed-8b83-8735af6d695b.jpg"
+   },
+   {
+    "name": "Jon Bernthal",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/john%20bernthal-672daee0-812b-11f1-a6db-f5b3ad6242ac.jpg"
+   },
+   {
+    "name": "Jacob Batalon",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/jacob%20batalon-1038f0e0-812b-11f1-b3b1-f758f5b69fa7.jpg"
+   },
+   {
+    "name": "Sadie Sink",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/sadie%20sink-d842f680-812b-11f1-989c-2fd9482ca8bc.jpg"
+   },
+   {
+    "name": "Tramell Tillman",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/TramellTillman-b70f85d0-1437-11f0-a28e-93f8b94bbdeb.jpg"
+   },
+   {
+    "name": "Michael Mando",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/Michael%20Mando-ed6417a0-812c-11f1-8ce1-f926bf243a18.jpg"
+   }
+  ],
+  "ratings": [
+   {
+    "by": "Bollywood Hungama News Network",
+    "value": 4,
+    "base": 5
+   },
+   {
+    "by": "The Times of India",
+    "value": 3.5,
+    "base": 5
+   },
+   {
+    "by": "India Today",
+    "value": 3.5,
+    "base": 5
+   },
+   {
+    "by": "Rediff",
+    "value": 3.5,
+    "base": 5
+   },
+   {
+    "by": "NDTV",
+    "value": 4,
+    "base": 5
+   },
+   {
+    "by": "News18",
+    "value": 3.5,
+    "base": 5
+   },
+   {
+    "by": "Pinkvilla",
+    "value": 3.5,
+    "base": 5
+   }
+  ]
+ },
+ {
+  "id": 240587,
+  "name": "Supnyu",
+  "desc": "Raised in a village by his poor mother, gifted student Shiv tops his district in Classes 5 and 12. With no college nearby, his mother pleads with a village boy living in the city to take him along so Shiv can enter college.",
+  "rel": "2026-11-27",
+  "cert": "UA13+",
+  "lang": "Garhwali",
+  "langs": [
+   "Garhwali"
+  ],
+  "genre": [
+   "Social",
+   "Drama"
+  ],
+  "dur": 155,
+  "poster": "https://cdn.district.in/movies-assets/images/cinema/supnyu-f80cc0b0-e8c6-11f1-bba9-ff8684c77825.jpg",
+  "hori": "https://cdn.district.in/movies-assets/images/cinema/supnnu-fd89c830-e8c6-11f1-b72f-9b145e2e3aa0.jpg",
+  "yt": "wIijVxKYg8U",
+  "trailers": {
+   "Garhwali": "wIijVxKYg8U"
+  },
+  "cast": [
+   {
+    "name": "Anuj Kandari",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/Anuj-Kandari-1b0b3890-c1e0-11ef-8ba8-c5ca47b54ab7.jpg"
+   },
+   {
+    "name": "Kamini Devshali",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/cast-image-200x200%20-%202026-11-25T132904.669-18c7abb0-e8a6-11f1-98f1-81a9c2da5ca0.png"
+   },
+   {
+    "name": "Ajay Singh Bisht",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/cast-image-200x200%20-%202026-11-25T133104.272-670804f0-e8a6-11f1-8c7e-05fecbc3f5ad.png"
+   },
+   {
+    "name": "Suman Gaur",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/cast-image-200x200%20-%202026-11-25T133252.351-a02e4c80-e8a6-11f1-bfaa-ad3b26a60f3b.png"
+   },
+   {
+    "name": "Debu Rawat",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/cast-image-200x200%20-%202026-11-25T133410.370-ce3a2bd0-e8a6-11f1-845c-a1c28120b679.png"
+   }
+  ],
+  "ratings": []
+ },
+ {
+  "id": 219550,
+  "name": "Udta Teer",
+  "desc": "Sent to India on an undercover mission, a Pakistani operative wakes up after an explosion with no memory of who he is. Convinced he’s an Indian officer, he sets out to foil the plans of his own agency.",
+  "rel": "2026-10-23",
+  "cert": "UA13+",
+  "lang": "Hindi",
+  "langs": [
+   "Hindi"
+  ],
+  "genre": [
+   "Spy",
+   "Comedy"
+  ],
+  "dur": 138,
+  "poster": "https://cdn.district.in/movies-assets/images/cinema/udata-teer-1cdf6650-ac2b-11f1-8022-dd288f256080.jpg",
+  "hori": "https://cdn.district.in/movies-assets/images/cinema/_Horizontal_Poster2%20(22)-4a310680-b7d5-11f1-a3a9-0d7db47abe92.jpg",
+  "yt": "c9BTK0tKeLM",
+  "trailers": {
+   "Hindi": "c9BTK0tKeLM"
+  },
+  "cast": [
+   {
+    "name": "Ayushmann Khurrana",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/Crew/ayushman-khurana.jpg"
+   },
+   {
+    "name": "Sara Ali Khan",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/sara-38ef9720-f3a6-11ed-b212-7bbea27a4ce9.jpg"
+   },
+   {
+    "name": "Gulshan Grover",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/Guksh-647f2350-79c4-11f0-b721-799d63111324.jpg"
+   },
+   {
+    "name": "Ram Kapoor",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/77887103-42e6fa50-ed9f-11ed-82e8-cf24b6293ec4.jpg"
+   },
+   {
+    "name": "Mukul Dev",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/Stills/Nirdosh/cast/Mukul-Dev.jpg"
+   },
+   {
+    "name": "Suhail Nayyar",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/Suhail-Nayyar--99a42970-b265-423a-a1a1-434da33e7580.jpg"
+   },
+   {
+    "name": "Rahul Bose",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/Rahu-30b92ed0-6405-11ed-9857-a75c44fafe71.jpg"
+   },
+   {
+    "name": "Brijendra Kala",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/Crew/brijendra-kala.jpg"
+   }
+  ],
+  "ratings": [
+   {
+    "by": "Bollywood Hungama News Network",
+    "value": 3,
+    "base": 5
+   },
+   {
+    "by": "The Times of India",
+    "value": 3,
+    "base": 5
+   },
+   {
+    "by": "India Today",
+    "value": 3.5,
+    "base": 5
+   },
+   {
+    "by": "News18",
+    "value": 3,
+    "base": 5
+   },
+   {
+    "by": "Pinkvilla",
+    "value": 3.5,
+    "base": 5
+   }
+  ]
+ },
+ {
+  "id": 225612,
+  "name": "Hanuman Ansh",
+  "desc": "After a devastating loss, a young boy embarks on a transformative spiritual journey inspired by Neem Karoli Baba. Along the way, faith, compassion and selfless service reshape his understanding of life.",
+  "rel": "2026-08-07",
+  "cert": "U",
+  "lang": "Hindi",
+  "langs": [
+   "Hindi",
+   "Telugu"
+  ],
+  "genre": [
+   "Biography",
+   "Devotional",
+   "Drama"
+  ],
+  "dur": 150,
+  "poster": "https://cdn.district.in/movies-assets/images/cinema/Hanuman-Ansh-3199a900-6975-11f1-a51b-91d242246b61.jpg",
+  "hori": "https://cdn.district.in/movies-assets/images/cinema/_Horizontal_Poster2-a502db50-7e74-11f1-8cd3-93ec36446945.jpg",
+  "yt": "DDyZq1QEybI",
+  "trailers": {
+   "Hindi": "YpGhCA2X3gU",
+   "Telugu": "DDyZq1QEybI"
+  },
+  "cast": [
+   {
+    "name": "Shobhinaw Satyaa",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/Gemini_Generated_Image_gwimzgwimzgwimzg%20(1)-eb0babf0-7dfb-11f1-af9a-c9557149987c.png"
+   },
+   {
+    "name": "Anil Rastogi",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/Anil-Rastogi-447b3290-a64a-11ef-83c7-45b404db6ec5.jpg"
+   },
+   {
+    "name": "Gulshan Pandey",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/gulshan-bf49f720-273d-11f1-bd98-eb3057714769.jpg"
+   },
+   {
+    "name": "Chandan K Anand",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/chandna1-eab54400-7dfa-11f1-b730-71ff91eb578a.jpeg"
+   },
+   {
+    "name": "Vishal Chaturvedi",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/visha%3B-881c5450-7dfa-11f1-be85-cb24c73349b1.jpeg"
+   }
+  ],
+  "ratings": [
+   {
+    "by": "News18",
+    "value": 3.5,
+    "base": 5
+   }
+  ]
+ },
+ {
+  "id": 213662,
+  "name": "DeSu7",
+  "desc": "DeSu7 is a gripping tale of love and redemption set against the dangerous backdrop of crime, politics and cross-border threats. When fate brings two lost souls together after years apart, a forgotten love reignites amidst a seemingly impossible struggle that could change everything.",
+  "rel": "2026-10-16",
+  "cert": "UA16+",
+  "lang": "Bengali",
+  "langs": [
+   "Bengali"
+  ],
+  "genre": [
+   "Action",
+   "Drama",
+   "Romance"
+  ],
+  "dur": 166,
+  "poster": "https://cdn.district.in/movies-assets/images/cinema/DE_Poster-acce4de0-75e8-11f1-80ec-558eb0b2a7f0.jpg",
+  "hori": "https://cdn.district.in/movies-assets/images/cinema/Horizontal-DeSu7.-jpg-1ce7db60-3d49-11f1-840e-63804c65ce25.jpg",
+  "yt": "ZRW6h0mzqNw",
+  "trailers": {
+   "Bengali": "ZRW6h0mzqNw"
+  },
+  "cast": [
+   {
+    "name": "Dev Adhikari",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/dev-adhikari-39382450-26a6-11ec-841c-470d951c9461.jpg"
+   },
+   {
+    "name": "Subhashree Ganguly",
+    "photo": "https://b.zmtcdn.com/data/edition_assets/17792464607628101.jpeg"
+   },
+   {
+    "name": "Anirban Bhattacharya",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/MovieIcons/Cast/Anirban-Bhattacharya.jpg"
+   },
+   {
+    "name": "Rajatava Dutta",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/Rajatava-Dutta-a6fb3120-a64c-11ef-83c7-45b404db6ec5.jpg"
+   },
+   {
+    "name": "Aparajita Adhya",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/Aparajita%20Auddy%20-9bbc1050-2d90-11f1-9463-c72aa6ddfa33.jpeg"
+   },
+   {
+    "name": "Kanchan Mullick",
+    "photo": "https://b.zmtcdn.com/data/edition_assets/17792465024247900.jpeg"
+   },
+   {
+    "name": "Priyanka Sarkar",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/MovieIcons/Cast/Priyanka-Sarkar.jpg"
+   }
+  ],
+  "ratings": []
+ },
+ {
+  "id": 233253,
+  "name": "Prempaatta",
+  "desc": "Set against the vibrant backdrop of a college NSS camp, this youthful rom-com tracks a group of students over a chaotic week. Through music and camaraderie, they find love, face rivalries, and discover themselves.",
+  "rel": "2026-11-27",
+  "cert": "UA13+",
+  "lang": "Malayalam",
+  "langs": [
+   "Malayalam"
+  ],
+  "genre": [
+   "Romance",
+   "Comedy"
+  ],
+  "dur": 127,
+  "poster": "https://cdn.district.in/movies-assets/images/cinema/_Poster%20(27)-ac4ac7d0-add4-11f1-b0d2-217a9297f6b6.jpg",
+  "hori": "https://cdn.district.in/movies-assets/images/cinema/_Horizontal_Poster2%20(28)-b187b910-add4-11f1-9bc4-4bbd48de40de.jpg",
+  "yt": "CPjV-msik-A",
+  "trailers": {
+   "Malayalam": "CPjV-msik-A"
+  },
+  "cast": [
+   {
+    "name": "Joemon Jyothir",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/Joemon-Jyothir-41d04270-a7ed-11ef-8bec-85ca743197e0.jpg"
+   },
+   {
+    "name": "Saiju Kurup",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/MovieIcons/Cast/Saiju-Kurup.jpg"
+   },
+   {
+    "name": "Siddique",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/Siddique-a94db8a0-4b1a-11ee-9976-c32b18db04ad.jpg"
+   },
+   {
+    "name": "Junaiz VP",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/junaiz-02c43070-9139-11ef-b907-a19bf42cde25.jpg"
+   },
+   {
+    "name": "Mamta Mohandas",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/Mamta-Mohandas-6dd42844-c2d2-4399-82e0-ec7752041d33.jpg"
+   },
+   {
+    "name": "Anusree",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/Anusree-8b944100-c924-11f0-a484-93b435449a96.png"
+   },
+   {
+    "name": "Rajesh Madhavan",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/RajeshMadhavan-788bb350-1500-11f0-8995-530fc031587e.jpg"
+   },
+   {
+    "name": "Sanju Sivram",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/sanjua-c9fec1c0-2f87-11ed-a9ee-2b81858502ba.jpg"
+   }
+  ],
+  "ratings": []
+ },
+ {
+  "id": 209812,
+  "name": "Awaara (2010)",
+  "desc": "A carefree young man agrees to drive a woman to Mumbai, unaware that both her past and his own choices will ignite a dangerous chase. As gangs close in from all sides, the journey turns into a fight for survival across highways and city streets. Their bond grows as they navigate fear, trust and escape together.",
+  "rel": "2010-04-02",
+  "cert": "U",
+  "lang": "Telugu",
+  "langs": [
+   "Telugu"
+  ],
+  "genre": [
+   "Action",
+   "Adventure",
+   "Drama"
+  ],
+  "dur": 144,
+  "poster": "https://cdn.district.in/movies-assets/images/cinema/AWARA_BMS_1%20(1)-47cfef90-c141-11f0-83cc-0594da99e4f8.jpg",
+  "hori": "https://cdn.district.in/movies-assets/images/cinema/_Horizontal_awara-664af9b0-c141-11f0-abc8-6f155aaa20b7.jpg",
+  "yt": "hK4RBLLjoCk",
+  "trailers": {
+   "Telugu": "hK4RBLLjoCk"
+  },
+  "cast": [
+   {
+    "name": "Karthik Sivakumar",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/Stills/Kadai-Kutty-Singam/cast/Karthik-Sivakumar.jpg"
+   },
+   {
+    "name": "Tamannaah Bhatia",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/cast-image-200x200%20-%202026-10-09T203421.967-c6db0360-c3f2-11f1-b11f-4fe85d784229.png"
+   },
+   {
+    "name": "Milind Soman",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/milind-aff90030-1e24-11ec-a0ae-3de447da04e5.jpg"
+   },
+   {
+    "name": "Soniya Deepti",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/sonia-73379260-c21c-11f0-aed0-7daab808801a.jpg"
+   },
+   {
+    "name": "N. Linguswamy",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/N.%20Linguswamy-45d09120-7b51-11f1-9e5e-455dc23781e3.jpeg"
+   }
+  ],
+  "ratings": []
+ },
+ {
+  "id": 240572,
+  "name": "Danger Boys",
+  "desc": "Struggling with unemployment and desperate for cash, three reckless youths venture into the dense Kavaledurga forest and hit strange mysteries. Unraveling its secrets, they wonder whether supernatural forces or human hands lurk inside.",
+  "rel": "2026-11-27",
+  "cert": "UA16+",
+  "lang": "Telugu",
+  "langs": [
+   "Telugu"
+  ],
+  "genre": [
+   "Mystery",
+   "Thriller"
+  ],
+  "dur": 139,
+  "poster": "https://cdn.district.in/movies-assets/images/cinema/danger-boys-psoter-561601d0-e895-11f1-b150-71a443872448.jpg",
+  "hori": "https://cdn.district.in/movies-assets/images/cinema/danger-boyss-58548020-e895-11f1-b756-af9d8eac9fe6.jpg",
+  "yt": "shqrf8SJ4Nc",
+  "trailers": {
+   "Telugu": "shqrf8SJ4Nc"
+  },
+  "cast": [
+   {
+    "name": "Vikash Uthaiah",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/Vikash%20Uthaiah-7d33eac0-f337-11ef-81a5-378ab06394d0.jpg"
+   },
+   {
+    "name": "Radha Bhagavati",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/radha1-9348d730-f337-11ef-a0fa-7b33eabc8ae4.jpg"
+   },
+   {
+    "name": "Raghav Kodachadri",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/Raghav%20Kodachadri-ac120e30-f337-11ef-a0fa-7b33eabc8ae4.jpg"
+   },
+   {
+    "name": "Harini Shreekanth",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/Harini%20Shreekanth-e905a410-ee9a-11ef-bd85-99649fab9b6d.jpg"
+   },
+   {
+    "name": "Ashwin Hassan",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/ashwin-15a54b40-95dd-11ef-a253-33f238ee5f34.jpg"
+   },
+   {
+    "name": "Navya Poojari",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/Navya-Poojari-79d6ebc0-2952-11ef-979d-f147c7b9bf17.jpg"
+   },
+   {
+    "name": "Mithun Thirthahalli",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/cast-image-200x200%20-%202026-11-25T112135.674-49a303e0-e894-11f1-8441-7f898f278b9f.png"
+   },
+   {
+    "name": "Abhijith Thirthahalli",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/cast-image-200x200%20-%202026-11-25T112211.461-5e951b30-e894-11f1-b649-43a655821e6a.png"
+   }
+  ],
+  "ratings": []
+ },
+ {
+  "id": 239548,
+  "name": "Hey Kannamma",
+  "desc": "When a spirited, carefree young man crosses paths with an independent woman carrying unspoken emotional scars, sparks fly as playful banter deepens into a tender journey of healing, trust, and unconditional love.",
+  "rel": "2026-11-27",
+  "cert": "UA16+",
+  "lang": "Telugu",
+  "langs": [
+   "Telugu"
+  ],
+  "genre": [
+   "Musical",
+   "Romance",
+   "Drama"
+  ],
+  "dur": 150,
+  "poster": "https://cdn.district.in/movies-assets/images/cinema/hey-kannamaa-ba445ee0-e250-11f1-941e-25c9a1fb214b.jpg",
+  "hori": "https://cdn.district.in/movies-assets/images/cinema/hey-hori-944d3700-e252-11f1-93af-77713353362c.jpg",
+  "yt": "KbH3JL72PdQ",
+  "trailers": {
+   "Telugu": "KbH3JL72PdQ"
+  },
+  "cast": [
+   {
+    "name": "Yashwanth Master",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/yashwanth%20master-ac8ef330-e10d-11f1-8444-27c27f63788d.jpeg"
+   },
+   {
+    "name": "Karthika Muralidharan",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/cast-image-200x200%20-%202026-11-15T212642.147-2ce3d830-e10d-11f1-b6fb-f73d93da5794.png"
+   },
+   {
+    "name": "Dhanashree Verma",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/cast-image-200x200%20-%202026-11-15T213348.870-30bb2980-e10e-11f1-8444-27c27f63788d.png"
+   },
+   {
+    "name": "Venkatesh Kakumanu",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/cast-image-200x200%20-%202026-09-30T115342.030-a10be170-bc97-11f1-b27f-d9920d0f3cb1.png"
+   },
+   {
+    "name": "Brahmaji",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/Brahmaji-928a9e00-812f-11f1-a6db-f5b3ad6242ac.jpeg"
+   },
+   {
+    "name": "Vennela Kishore",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/Vennela-Kishore--abe62320-6132-11ef-ab88-c71a50c73cdf.jpg"
+   },
+   {
+    "name": "Sasi Kumar Muthuluri ",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/Sasi%20Kumar%20Muthuluri%20-200x200-f652f950-e250-11f1-859e-ffb31cc7db80.jpg"
+   }
+  ],
+  "ratings": []
+ },
+ {
+  "id": 240574,
+  "name": "I Hate Marriage",
+  "desc": "Examining modern Gen Z views on romance, ambition, and personal freedom, the story follows young couples navigating a familiar crossroads why partners genuinely in love still struggle to defy family expectations on arranged marriage.",
+  "rel": "2026-11-27",
+  "cert": "A",
+  "lang": "Telugu",
+  "langs": [
+   "Telugu"
+  ],
+  "genre": [
+   "Romance",
+   "Drama"
+  ],
+  "dur": 105,
+  "poster": "https://cdn.district.in/movies-assets/images/cinema/i-hate-marriage-df9bd1f0-e8bd-11f1-bfaa-ad3b26a60f3b.jpg",
+  "hori": "https://cdn.district.in/movies-assets/images/cinema/i-hate--d5ddc560-e8bd-11f1-845c-a1c28120b679.jpg",
+  "yt": "4a3K_vYmWy4",
+  "trailers": {
+   "Telugu": "4a3K_vYmWy4"
+  },
+  "cast": [
+   {
+    "name": "Sugi Vijay",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/Sugi_Vijay_mawk9l_c_fill%2Cw_200%2Ch_200-0604d800-7f1b-11ef-816e-6191a0b38ee0.jpg"
+   },
+   {
+    "name": "Zupsy Bhadra",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/Zupsy%20Bhadra%20-200x200-4b613c90-e8be-11f1-9764-7fb0f190b15d.jpg"
+   },
+   {
+    "name": "Harika Rajender Innamuri",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/Cast%20image-Recovered.psd_0026_Harika%20Rajender%20Innamuri-9cf9d5a0-0a47-11f0-b929-af75fc738f61.jpg"
+   },
+   {
+    "name": "Ravi Varma Adduri",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/Ravi_Varma_Adduri-2681edc0-795e-11ee-8147-ef6e4eb6a4d7.jpg"
+   },
+   {
+    "name": "Parmesh Renukuntla",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/Aa%20Director-87fa8ad0-e8be-11f1-bfaa-ad3b26a60f3b.png"
+   }
+  ],
+  "ratings": []
+ },
+ {
+  "id": 240101,
+  "name": "Flat 807",
+  "desc": "One high-rise address connects strangers juggling love, ambition, and unspoken truths. As sudden twists pull their paths together, lighthearted banter gives way to raw action, suspense, and life-changing choices.",
+  "rel": "2026-11-26",
+  "cert": "",
+  "lang": "Tamil",
+  "langs": [
+   "Tamil"
+  ],
+  "genre": [
+   "Social",
+   "Drama"
+  ],
+  "dur": 0,
+  "poster": "https://cdn.district.in/movies-assets/images/cinema/flat-807-e990ad40-e70d-11f1-8679-3d8c45997393.jpg",
+  "hori": "https://cdn.district.in/movies-assets/images/cinema/flat-807-hori-ef079a40-e70d-11f1-b133-3106532cb0f4.jpg",
+  "yt": "CW33kOcM4qM",
+  "trailers": {},
+  "cast": [
+   {
+    "name": "Karthick Raj",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/Aa%20Director-c4188820-e709-11f1-bb38-3bb6bd525cf3.png"
+   }
+  ],
+  "ratings": []
+ },
+ {
+  "id": 240204,
+  "name": "Pei Pidichirukku",
+  "desc": "Trapped in a risky deal with a rival company, an irresponsible businessman faces life-threatening events. Learning his late wife's spirit is behind the terror and his daughter's spirit is guarding him, he fights to save innocent children.",
+  "rel": "2026-11-27",
+  "cert": "UA16+",
+  "lang": "Tamil",
+  "langs": [
+   "Tamil"
+  ],
+  "genre": [
+   "Supernatural",
+   "Thriller"
+  ],
+  "dur": 111,
+  "poster": "https://cdn.district.in/movies-assets/images/cinema/PEDIIII-POSTER-fb098910-e4ac-11f1-aa38-896ebc50bd4c.jpg",
+  "hori": "https://cdn.district.in/movies-assets/images/cinema/PEII-PIDI-fece3230-e4ac-11f1-a5a4-4dcb52042913.jpg",
+  "yt": "npGiVNNL1UU",
+  "trailers": {
+   "Tamil": "npGiVNNL1UU"
+  },
+  "cast": [
+   {
+    "name": "Annadurai Chinnamuthu",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/cast-image-200x200%20-%202026-11-20T115603.828-498e5040-e4ab-11f1-ac09-3b8ae1beeab2.png"
+   },
+   {
+    "name": "Muthra Annadurai",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/cast-image-200x200%20-%202026-11-20T115356.855-fb2d9dc0-e4aa-11f1-bb9b-4360f07dae92.png"
+   },
+   {
+    "name": "Saranvash Murugan",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/cast-image-200x200%20-%202026-11-20T115112.068-99030040-e4aa-11f1-9914-af0acaf115dd.png"
+   },
+   {
+    "name": "Helen Kumaran",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/Helen%20Kumaran-e66b7010-e4aa-11f1-ac09-3b8ae1beeab2.jpg"
+   },
+   {
+    "name": "Venkat Chandra Anandhan",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/cast-image-200x200%20-%202026-11-20T115722.841-79abaa70-e4ab-11f1-ac09-3b8ae1beeab2.png"
+   },
+   {
+    "name": "Vijay Ganesh",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/cast-image-200x200%20-%202026-11-20T115819.156-982ad340-e4ab-11f1-9a04-d11296913cf1.png"
+   },
+   {
+    "name": "Jayanthimala Soundarajan",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/cast-image-200x200%20-%202026-11-20T115909.172-b76bec80-e4ab-11f1-b2ef-6d44dd961e41.png"
+   },
+   {
+    "name": "Dhuruvan Naresh",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/cast-image-200x200%20-%202026-11-20T120005.975-d9b5b1e0-e4ab-11f1-9a04-d11296913cf1.png"
+   }
+  ],
+  "ratings": []
+ },
+ {
+  "id": 240229,
+  "name": "Jedusi",
+  "desc": "A promising future between village hardware businessman Sakthi and Kaveri shatters after predatory college authorities exploit her in Chennai—forcing a devastated Kaveri home as simmering outrage grips the entire village.",
+  "rel": "2026-11-27",
+  "cert": "UA16+",
+  "lang": "Tamil",
+  "langs": [
+   "Tamil"
+  ],
+  "genre": [
+   "Social",
+   "Thriller"
+  ],
+  "dur": 114,
+  "poster": "https://cdn.district.in/movies-assets/images/cinema/jedusi-psot-59192140-e738-11f1-9511-49ebe1ac137b.jpg",
+  "hori": "https://cdn.district.in/movies-assets/images/cinema/jedusi-cover-5d648690-e738-11f1-8196-99bd4e8fda73.jpg",
+  "yt": "sDy1l2XV8hc",
+  "trailers": {
+   "Tamil": "sDy1l2XV8hc"
+  },
+  "cast": [
+   {
+    "name": "Seramani Srithar",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/cast-image-200x200%20-%202026-11-23T172434.209-a9b5dde0-e734-11f1-ae92-17417c290ebd.png"
+   },
+   {
+    "name": "Suveta Shrimpton",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/Suveta%20Shrimpton_resized-c672fb00-a4a4-11ee-a5bf-d57c26f93d70.png"
+   },
+   {
+    "name": "A.Venkatesh",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/A.%20Venkatesh%20(1)%20(1)-f525cd60-3634-11f0-aa9f-8fefdb33bbbf.jpg"
+   },
+   {
+    "name": "Aruvi Madankumar",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/cast-image-200x200%20-%202026-11-23T172816.704-2f07cf80-e735-11f1-92e9-855822977114.png"
+   },
+   {
+    "name": "Black Pondi",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/cast-image-200x200%20-%202026-11-23T172951.318-68abab80-e735-11f1-9d93-0ddaf0884820.png"
+   },
+   {
+    "name": "Bava Chelladurai",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/cast-image-200x200%20-%202026-11-23T173058.449-8ee65a20-e735-11f1-92e9-855822977114.png"
+   },
+   {
+    "name": "Nataraj Ekambaram",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/cast-image-200x200%20-%202026-11-24T114936.211-095332d0-e7cf-11f1-b04a-edd8af856113.png"
+   }
+  ],
+  "ratings": []
+ },
+ {
+  "id": 240429,
+  "name": "Chitukurinji",
+  "desc": "Some love stories refuse to stay buried in the past. When unexpected events link a Cochin research scholar with a Nellore doctor, their shared journey uncovers a generational secret where nature and destiny unite two hearts.",
+  "rel": "2026-11-27",
+  "cert": "U",
+  "lang": "Tamil",
+  "langs": [
+   "Tamil"
+  ],
+  "genre": [
+   "Romance",
+   "Fantasy"
+  ],
+  "dur": 147,
+  "poster": "https://cdn.district.in/movies-assets/images/cinema/Ck-poster-b2643800-e80c-11f1-b756-af9d8eac9fe6.jpg",
+  "hori": "https://cdn.district.in/movies-assets/images/cinema/CK.-(1)-b672bb60-e80c-11f1-96d0-897eab799a10.jpg",
+  "yt": "2fXFBxkzOhs",
+  "trailers": {
+   "Tamil": "2fXFBxkzOhs"
+  },
+  "cast": [
+   {
+    "name": "Rajith Menon",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/cast-image-200x200%20-%202026-11-23T174007.349-d9761200-e736-11f1-8679-3d8c45997393.png"
+   },
+   {
+    "name": "Deepshikha Chandran",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/images10-09e7df20-4cf7-11f1-ab00-2bad8ba2a996.jpeg"
+   },
+   {
+    "name": "Naksha Saran",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/Naksha%20Saran1-b8f50b90-e565-11f0-8deb-d99a6e9c8059.jpg"
+   },
+   {
+    "name": "Sriram Karthik",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/cast-image-200x200%20-%202026-11-23T174133.937-0b0f84e0-e737-11f1-ae92-17417c290ebd.png"
+   },
+   {
+    "name": "VJ Pappu",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/Vj%20Pappu-1ccaca00-7c08-11f0-8df3-db01d1baa444.jpg"
+   },
+   {
+    "name": "VJ Meenakshi Sundharam",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/cast-image-200x200%20-%202026-11-23T174647.248-c337d630-e737-11f1-b133-3106532cb0f4.png"
+   }
+  ],
+  "ratings": []
+ },
+ {
+  "id": 240476,
+  "name": "Mouna Mozhigal",
+  "desc": "Fixated on marrying a beautiful woman, a young man wins over a Miss Chennai contestant despite rocky early clashes. After tragedy strips away her beauty, he must choose between physical appearance and genuine devotion.",
+  "rel": "2026-11-27",
+  "cert": "UA",
+  "lang": "Tamil",
+  "langs": [
+   "Tamil"
+  ],
+  "genre": [
+   "Romance",
+   "Drama"
+  ],
+  "dur": 119,
+  "poster": "https://cdn.district.in/movies-assets/images/cinema/mouna-mozhigal-c63e3a80-e80a-11f1-9a30-35faf7c68418.jpg",
+  "hori": "https://cdn.district.in/movies-assets/images/cinema/mona-cover-cae04b50-e80a-11f1-a596-bf50bcc2efcf.jpg",
+  "yt": "eKrtzavwx94",
+  "trailers": {
+   "Tamil": "eKrtzavwx94"
+  },
+  "cast": [
+   {
+    "name": "Shakir Mano",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/cast-image-200x200%20-%202026-11-24T135248.808-4570ffc0-e7e0-11f1-8180-b3e0c449235d.png"
+   },
+   {
+    "name": "Sriman Balachandran",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/cast-image-200x200%20-%202026-11-24T135331.761-5e0f2f20-e7e0-11f1-8180-b3e0c449235d.png"
+   },
+   {
+    "name": "Archana Singh",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/cast-image-200x200%20-%202026-11-24T135427.114-796a5ba0-e7e0-11f1-a8e9-254f524c04f2.png"
+   },
+   {
+    "name": "Arjunan",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/MovieIcons/Cast/Arjunan.jpg"
+   },
+   {
+    "name": "Thalaivasal Vijay",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/thalaivasal-vijay-3df83180-e844-11ee-a7a0-b5f7bbf7e72d.jpg"
+   },
+   {
+    "name": "A.C Soundar Chinnaraj",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/cast-image-200x200%20-%202026-11-24T135610.756-ba064660-e7e0-11f1-a8e9-254f524c04f2.png"
+   }
+  ],
+  "ratings": []
+ },
+ {
+  "id": 240156,
+  "name": "Lakshmi Puthra",
+  "desc": "Against the vibrant backdrop of Mandya, a grounded young man navigates love, banter with friends, and unexpected family hurdles, discovering that his mother's unconditional support remains his greatest strength through every storm.",
+  "rel": "2026-11-27",
+  "cert": "",
+  "lang": "Kannada",
+  "langs": [
+   "Kannada"
+  ],
+  "genre": [
+   "Romance",
+   "Comedy",
+   "Drama"
+  ],
+  "dur": 0,
+  "poster": "https://cdn.district.in/movies-assets/images/cinema/lakshmi-poster-41f18c50-e4c7-11f1-89bd-235ce681d605.jpg",
+  "hori": "https://cdn.district.in/movies-assets/images/cinema/laksmi--3d61f210-e4c7-11f1-a5ca-67b754e26a61.jpg",
+  "yt": "mjmUAJULQL0",
+  "trailers": {
+   "Kannada": "mjmUAJULQL0"
+  },
+  "cast": [
+   {
+    "name": "Chikkanna",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/Stills/Anjaniputra-kannad/cast/Chikkanna.jpg"
+   },
+   {
+    "name": "Vanditha Gowda",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/Vanditha%20Gowda-converted-from-jpg-19ee4830-6ed2-11f1-b625-b7df497a32aa.jpeg"
+   },
+   {
+    "name": "Tara",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/tara-76fd0c50-63e2-11f1-a40a-0b97aa7555ef.jpg"
+   },
+   {
+    "name": "Kuri Prathap",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/Kuri_Prathap_ae5bgr-09f6d010-5876-11ef-bc2e-dd86e18787d9.jpg"
+   },
+   {
+    "name": "Dharmanna Kadur",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/Dharmanna-Kadur-46ba5f35-f6bd-44fb-beaf-d15facae52bb.jpg"
+   },
+   {
+    "name": "Girish Shivanna",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/Girish_Shivanna_odhuli-dd845570-5875-11ef-a1d4-fb7e62a306ff.jpg"
+   },
+   {
+    "name": "Vijay Swamy",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/Screenshot%202026-11-20%20at%203.22.57%E2%80%AFPM-HD-200x200-61465f30-e4c8-11f1-8220-bfc163971a05.jpg"
+   }
+  ],
+  "ratings": []
+ },
+ {
+  "id": 240495,
+  "name": "Guruthwakarshane",
+  "desc": "Determined to honor his mother's wish and arrange money for her critical heart operation, a young man heads to Mysore. Facing unforeseen hurdles along the way, his quiet devotion and grit undergo their toughest test yet.",
+  "rel": "2026-11-27",
+  "cert": "UA13+",
+  "lang": "Kannada",
+  "langs": [
+   "Kannada"
+  ],
+  "genre": [
+   "Family",
+   "Drama"
+  ],
+  "dur": 132,
+  "poster": "https://cdn.district.in/movies-assets/images/cinema/guru-10400a40-e80c-11f1-a731-214c893ea930.jpg",
+  "hori": "https://cdn.district.in/movies-assets/images/cinema/guru-hori-1d3944a0-e80c-11f1-b756-af9d8eac9fe6.jpg",
+  "yt": "vUQ2I9AME-I",
+  "trailers": {
+   "Kannada": "vUQ2I9AME-I"
+  },
+  "cast": [
+   {
+    "name": "Jayanth Dore",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/cast-image-200x200%20-%202026-11-24T125637.686-688eb090-e7d8-11f1-88e8-4b06c81f8b7c.png"
+   },
+   {
+    "name": "Sukruthi Prabhakar",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/cast-image-200x200%20-%202026-11-24T125726.908-838a30e0-e7d8-11f1-99bf-eb2fcfc90009.png"
+   },
+   {
+    "name": "Divyakumar Sathegala",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/cast-image-200x200%20-%202026-11-24T125810.361-d7421360-e7d8-11f1-8180-b3e0c449235d.png"
+   },
+   {
+    "name": "Vijay Indwadi",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/cast-image-200x200%20-%202026-11-24T130157.198-255b5ca0-e7d9-11f1-8180-b3e0c449235d.png"
+   },
+   {
+    "name": "Dr Banuprakash A S",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/cast-image-200x200%20-%202026-11-24T130245.390-56da90c0-e7d9-11f1-bb38-3bb6bd525cf3.png"
+   },
+   {
+    "name": "Siddu Mandya",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/siddu_firimq-a74ee280-6a0d-11f1-8c3f-35a0915d788d.jpg"
+   },
+   {
+    "name": "Sourya Naidu",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/cast-image-200x200%20-%202026-11-24T130511.006-97f659e0-e7d9-11f1-9d93-0ddaf0884820.png"
+   },
+   {
+    "name": "Mamatha Thuruvekere",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/cast-image-200x200%20-%202026-11-24T130558.688-b57529b0-e7d9-11f1-99bf-eb2fcfc90009.png"
+   }
+  ],
+  "ratings": []
+ },
+ {
+  "id": 236277,
+  "name": "Signal at 11:30",
+  "desc": "A late night commute turns into a nightmare when a sudden road encounter triggers pure chaos. Santhosh Prathap and Bhavya Trikha race across dark city streets to escape deadly pursuers in the dark shadows before dawn breaks.",
+  "rel": "2026-11-27",
+  "cert": "UA16+",
+  "lang": "Tamil",
+  "langs": [
+   "Tamil"
+  ],
+  "genre": [
+   "Mystery",
+   "Thriller"
+  ],
+  "dur": 116,
+  "poster": "https://cdn.district.in/movies-assets/images/cinema/signal-poster-77d06d20-c6e3-11f1-8bef-23d818acd32b.jpg",
+  "hori": "https://cdn.district.in/movies-assets/images/cinema/signal-hoir-7c8c4780-c6e3-11f1-82ae-012351409106.jpg",
+  "yt": "ff7TIzi0p3Q",
+  "trailers": {
+   "Telugu": "ff7TIzi0p3Q"
+  },
+  "cast": [
+   {
+    "name": "Santhosh Prathap",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/Santhosh%20Prathap%20a-6ba9a680-dc9a-11f0-99da-7b0dc8927710.png"
+   },
+   {
+    "name": "Bhavya Trikha",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/Bhavya%20Trikka-df7a10b0-1e93-11f0-a22b-459bceb33eba.jpg"
+   },
+   {
+    "name": "Pujita Ponnada",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/Pujita-Ponnada-97db8890-b63d-11ec-9e8e-5b90a0fc4356.jpg"
+   },
+   {
+    "name": "Jayaprakash",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/Jayaprakash-1b9dca6a-5755-4ac0-ac60-0db42bf42813.jpg"
+   },
+   {
+    "name": "Munishkanth",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/Munishkanth-9fdbc640-1e30-11f1-8dbf-3532420ba149.jpg"
+   },
+   {
+    "name": "Malarvizhi Natesan",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/cast-image-200x200%20-%202026-10-12T185248.880-0d5e5a90-c640-11f1-88f5-d9fe631b24bf.png"
+   }
+  ],
+  "ratings": []
+ },
+ {
+  "id": 240570,
+  "name": "Relax Aagi",
+  "desc": "A jobless conman living off his parents boasts that he will soon be a big shot, until a sudden kidnapping turns his life upside down and makes him the overnight talk of Karnataka as owner of five thousand crores.",
+  "rel": "2026-11-27",
+  "cert": "UA16+",
+  "lang": "Kannada",
+  "langs": [
+   "Kannada"
+  ],
+  "genre": [
+   "Comedy",
+   "Thriller"
+  ],
+  "dur": 145,
+  "poster": "https://cdn.district.in/movies-assets/images/cinema/relx-poste-8b69ec30-e8b7-11f1-bba9-ff8684c77825.jpg",
+  "hori": "https://cdn.district.in/movies-assets/images/cinema/relx-cover-89d51b60-e8b7-11f1-9927-3578f208d260.jpg",
+  "yt": "O5AnXeREw-s",
+  "trailers": {
+   "Kannada": "O5AnXeREw-s"
+  },
+  "cast": [
+   {
+    "name": "Komal Kumar",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/KomalKumar-cc72aca0-909c-11ef-b907-a19bf42cde25.jpg"
+   },
+   {
+    "name": "Sonal Monteiro",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/SonalMonteiro-687b1d70-5e57-11f0-955e-b3a7ddd74d55.jpeg"
+   },
+   {
+    "name": "Vinod Prabhakar",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/vinod-prabhakar-df80e600-8f13-11ec-891d-751fcf51b961.jpg"
+   },
+   {
+    "name": "Achyuth Kumar",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/MovieIcons/Cast/Achyuth-Kumar.jpg"
+   },
+   {
+    "name": "Aruna Balraj",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/arunaa_fvcy83-50c09820-3e11-11ef-95aa-f7343890830b.jpg"
+   },
+   {
+    "name": "Srinivasa C Mandya",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/Srinivasa%20C%20Mandya%20%20-200x200-38f86500-e8ba-11f1-b6d3-0f233bee5b9b.jpg"
+   }
+  ],
+  "ratings": []
+ },
+ {
+  "id": 240571,
+  "name": "Kakhandaki Sri Mahipati Dasaru",
+  "desc": "Once a high official in Adil Shah's court, Mahipatidasaru renounces power and wealth after the influence of a Sufi saint and his guru, embracing the Haridasa path and composing eleven kirtans in six languages.",
+  "rel": "2026-11-27",
+  "cert": "U",
+  "lang": "Kannada",
+  "langs": [
+   "Kannada"
+  ],
+  "genre": [
+   "Biography",
+   "Drama"
+  ],
+  "dur": 144,
+  "poster": "https://cdn.district.in/movies-assets/images/cinema/kakkandaki-sri-4b3f15f0-e8bb-11f1-8672-dd019f3f7f5c.jpg",
+  "hori": "https://cdn.district.in/movies-assets/images/cinema/kakkanakkii-40908ee0-e8bb-11f1-9927-3578f208d260.jpg",
+  "yt": "xSU1QQyqxzU",
+  "trailers": {
+   "Kannada": "xSU1QQyqxzU"
+  },
+  "cast": [
+   {
+    "name": "Vijayanand Naik",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/Vijayanand%20Naik-200x200-bc135cf0-e8bb-11f1-98f1-81a9c2da5ca0.jpg"
+   },
+   {
+    "name": "Chandani Garthikere",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/Chandani%20Garthikere%20-200x200-68f30a10-e8bc-11f1-8672-dd019f3f7f5c.jpg"
+   },
+   {
+    "name": "Dr. Madhusudhan Havaldar",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/Dr.%20Madhusudhan%20Havaldar-200x200-988ab980-e8bc-11f1-b72f-9b145e2e3aa0.jpg"
+   }
+  ],
+  "ratings": []
+ },
+ {
+  "id": 240650,
+  "name": "Nellai Boys",
+  "desc": "Set in southern Tamil Nadu, this hard-hitting social drama confronts the harsh reality of caste-based honour killings. Anchored by Arivazhagan, Hema Rajkumar, and Vela Ramamoorthy, it highlights fierce Nellai friendship and love under threat.",
+  "rel": "2026-11-27",
+  "cert": "UA16+",
+  "lang": "Tamil",
+  "langs": [
+   "Tamil"
+  ],
+  "genre": [
+   "Social",
+   "Drama"
+  ],
+  "dur": 105,
+  "poster": "https://cdn.district.in/movies-assets/images/cinema/nellie-fe8b47c0-e8c8-11f1-a169-9b40ef661ce5.jpg",
+  "hori": "https://cdn.district.in/movies-assets/images/cinema/nalle-hori-51540f50-e8c9-11f1-9927-3578f208d260.jpg",
+  "yt": "M4r3aClMw7M",
+  "trailers": {
+   "Tamil": "M4r3aClMw7M"
+  },
+  "cast": [
+   {
+    "name": "Hema Rajkumar",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/cast-image-200x200%20-%202026-11-25T162812.640-24129070-e8bf-11f1-845c-a1c28120b679.png"
+   },
+   {
+    "name": "Kamalkumar G",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/cast-image%20(3)-657494e0-e8c0-11f1-bfaa-ad3b26a60f3b.png"
+   }
+  ],
+  "ratings": []
+ },
+ {
+  "id": 240575,
+  "name": "Chindi Pakad",
+  "desc": "Following neglected ragpickers in Maharashtra who live off urban waste, the story asks what happens if they stop working for a single day. When corrupt forces threaten their permanent homes, it exposes injustice and defends dignity.",
+  "rel": "2026-11-27",
+  "cert": "A",
+  "lang": "Hindi",
+  "langs": [
+   "Hindi"
+  ],
+  "genre": [
+   "Social",
+   "Drama"
+  ],
+  "dur": 119,
+  "poster": "https://cdn.district.in/movies-assets/images/cinema/chindi-pakdi-de11ba10-e8be-11f1-845c-a1c28120b679.jpg",
+  "hori": "https://cdn.district.in/movies-assets/images/cinema/chinid-dada5cd0-e8be-11f1-8e18-a941d4ba2c92.jpg",
+  "yt": "tuLnkapaGHw",
+  "trailers": {
+   "Hindi": "tuLnkapaGHw"
+  },
+  "cast": [
+   {
+    "name": "Hansi Siddiqui",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/cast-image-200x200%20-%202026-11-25T115504.480-f67e4760-e898-11f1-b33d-ed30fb7708a9.png"
+   },
+   {
+    "name": "Chittrali Das",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/ChittraliDas-a03768d0-03c2-11f0-abed-03538c2be683.jpg"
+   },
+   {
+    "name": "Mahi Roy",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/cast-image-200x200%20-%202026-11-25T115600.026-19c70630-e899-11f1-96d0-897eab799a10.png"
+   },
+   {
+    "name": "Parinidhi Choursia",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/cast-image-200x200%20-%202026-11-25T115657.557-3f67bec0-e899-11f1-b33d-ed30fb7708a9.png"
+   },
+   {
+    "name": "Rajesh Sonune",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/cast-image-200x200%20-%202026-11-25T115803.844-6dbf9b30-e899-11f1-a3de-f1ad836620b6.png"
+   },
+   {
+    "name": "Prasenjit Chakraborthy",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/cast-image-200x200%20-%202026-11-25T120031.252-bfe56c00-e899-11f1-bfaa-ad3b26a60f3b.png"
+   }
+  ],
+  "ratings": []
+ },
+ {
+  "id": 240573,
+  "name": "Khush Raho",
+  "desc": "Capturing modern youth's struggle with despair and the path back to hope, the story centers on Krishna. Shattered after his grandmother's death and heartbreak with Maya, he retreats from family until his father Shyam turns to therapy.",
+  "rel": "2026-11-27",
+  "cert": "UA13+",
+  "lang": "Sindhi",
+  "langs": [
+   "Sindhi"
+  ],
+  "genre": [
+   "Family",
+   "Drama"
+  ],
+  "dur": 118,
+  "poster": "https://cdn.district.in/movies-assets/images/cinema/khuash-raho-61360830-e8bd-11f1-8c7e-05fecbc3f5ad.jpg",
+  "hori": "https://cdn.district.in/movies-assets/images/cinema/khus-rhaoo-hori-5c88fae0-e8bd-11f1-845c-a1c28120b679.jpg",
+  "yt": "jKW2ZSdqdjo",
+  "trailers": {
+   "Sindhi": "jKW2ZSdqdjo"
+  },
+  "cast": [
+   {
+    "name": "Guarav Pamnani",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/cast-image-200x200%20-%202026-11-25T123219.098-29f64c00-e89e-11f1-a59c-a9ef15aff976.png"
+   },
+   {
+    "name": "Nishi Paryani",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/cast-image-200x200%20-%202026-11-25T123417.214-73d10130-e89e-11f1-8e18-a941d4ba2c92.png"
+   },
+   {
+    "name": "Nishita Budhwani,",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/cast-image-200x200%20-%202026-11-25T122908.181-b946f220-e89d-11f1-a967-0355ec805855.png"
+   },
+   {
+    "name": "Deepak Watwani",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/cast-image-200x200%20-%202026-11-25T123557.171-af570ab0-e89e-11f1-8c7e-05fecbc3f5ad.png"
+   }
+  ],
+  "ratings": []
+ },
+ {
+  "id": 240576,
+  "name": "Apsara: Born To Rise",
+  "desc": "As Apsara steps into a new chapter of life, her past and present gradually come face to face. Unfolding memories reveal the emotional wounds, heartbreak, and love that shaped her—driving her determined struggle for self-identity.",
+  "rel": "2026-11-27",
+  "cert": "UA16+",
+  "lang": "Odia",
+  "langs": [
+   "Odia"
+  ],
+  "genre": [
+   "Psychological",
+   "Drama"
+  ],
+  "dur": 136,
+  "poster": "https://cdn.district.in/movies-assets/images/cinema/apsara--41d32430-e8bf-11f1-9764-7fb0f190b15d.jpg",
+  "hori": "https://cdn.district.in/movies-assets/images/cinema/born-the-rise-c5020000-e8c5-11f1-a8a4-791b9fb8a213.jpg",
+  "yt": "rPVYdi8v-7I",
+  "trailers": {
+   "Odia": "rPVYdi8v-7I"
+  },
+  "cast": [
+   {
+    "name": "Varsha Priyadarshini",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/Varsha%20Priyadarshini-b7184370-9b59-11ef-9067-ef53efb5db60.jpg"
+   },
+   {
+    "name": "Jayjeet Das",
+    "photo": "https://assetscdn1.paytm.com/images/cinema/Jayjeet-Das-754d4720-ccf4-11ef-898e-a14010898a08.jpg"
+   },
+   {
+    "name": "Chandan Kar",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/cast-image-200x200%20-%202026-11-25T120737.270-c50da750-e89a-11f1-98f1-81a9c2da5ca0.png"
+   },
+   {
+    "name": "Bobby Islam",
+    "photo": "https://cdn.district.in/movies-assets/images/cinema/cast-image-200x200%20-%202026-11-25T121043.606-2696fbc0-e89b-11f1-a59c-a9ef15aff976.png"
    }
   ],
   "ratings": []

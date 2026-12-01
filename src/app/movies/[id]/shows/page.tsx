@@ -35,7 +35,7 @@ export default function ShowsPage() {
 function Shows() {
   const { id } = useParams<{ id: string }>();
   const params = useSearchParams();
-  const { getMovie, index, city } = useCatalog();
+  const { getMovie, index, city, settings, fetchedAt } = useCatalog();
   const movie = getMovie(id);
   const area = useArea();
   const cinemas = useCinemas();
@@ -252,8 +252,8 @@ function Shows() {
         <p className="mt-4 flex items-start gap-2 text-xs text-faint">
           <Info size={13} className="mt-px shrink-0" />
           <span>
-            Showtimes, screens and seat prices as listed on District.
-            {carried && " Cinemas haven't published this date yet, so times are carried forward from the latest listings and may change."} A convenience fee of ₹28 + GST per ticket applies at checkout.
+            Showtimes, screens and seat prices as listed on District, updated {updatedAgo(fetchedAt, now)}.
+            {carried && " Cinemas haven't published this date yet, so times are carried forward from the latest listings and may change."} A convenience fee of ₹{settings.convenienceFee} + GST per ticket applies at checkout.
           </span>
         </p>
       </div>
@@ -297,6 +297,15 @@ function Shows() {
       </AnimatePresence>
     </Page>
   );
+}
+
+/** "12 min ago" style label for when the listings were fetched */
+function updatedAgo(iso: string, now: number | null) {
+  if (now === null) return 'recently';
+  const m = Math.max(1, Math.round((now - new Date(iso).getTime()) / 60000));
+  if (m < 60) return `${m} min ago`;
+  const h = Math.round(m / 60);
+  return h < 48 ? `${h} h ago` : `${Math.round(h / 24)} days ago`;
 }
 
 function FilterGroup({ label, children }: { label: string; children: React.ReactNode }) {

@@ -68,6 +68,19 @@ function TicketView({ booking, fresh, movie, cinema }: { booking: Booking; fresh
   const { cancelBooking, toast, draft, setDraft } = useTicketX();
   const now = useNow();
 
+  useEffect(() => {
+    if (booking.status !== 'confirmed') return;
+    fetch(`/api/bookings/${booking.id}`)
+      .then((r) => (r.ok ? r.json() : null))
+      .then((s: { status: string; refund: number | null } | null) => {
+        if (s?.status === 'cancelled') {
+          cancelBooking(booking.id, s.refund ?? 0);
+          toast('This booking was cancelled by the cinema. A refund is on its way.', 'info');
+        }
+      })
+      .catch(() => {});
+  }, [booking.id, booking.status, cancelBooking, toast]);
+
   // The seat hold for this show is now a confirmed booking
   useEffect(() => {
     if (draft?.showId === booking.showId) setDraft(null);
@@ -333,6 +346,11 @@ function TicketView({ booking, fresh, movie, cinema }: { booking: Booking; fresh
               className="flex-1"
               onClick={() => {
                 cancelBooking(booking.id, refund);
+                fetch(`/api/bookings/${booking.id}`, {
+                  method: 'PATCH',
+                  headers: { 'content-type': 'application/json' },
+                  body: JSON.stringify({ phone: booking.contact.phone, refund }),
+                }).catch(() => {});
                 setCancelOpen(false);
                 toast(`Cancelled. ${inr(refund, 2)} will be refunded.`, 'success');
               }}

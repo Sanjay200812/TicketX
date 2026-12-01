@@ -7,6 +7,9 @@ import { getCity } from './cities';
 import { toCinema, type RawCinema } from './catalog';
 import { formatName, slugify } from './normalize';
 import type { CityPayload, RawSession } from './payload';
+import type { MovieEdit } from './admin-types';
+import { getOverrides, takenSeats } from './store';
+import { refreshIfStale } from './autorefresh';
 
 /**
  * Films, cinemas and showtimes per city, from the District snapshot in src/data.
@@ -136,39 +139,108 @@ function screenKind(total: number, reclinerOnly: boolean): ScreenKind {
   return 'standard';
 }
 
-export const getCityPayload = cache((cityId: string): CityPayload => {
+function applyMovieEdit(m: Movie, e: MovieEdit | undefined): Movie {
+  if (!e) return m;
+  return {
+    ...m,
+    title: e.title?.trim() || m.title,
+    synopsis: e.synopsis?.trim() || m.synopsis,
+    posterUrl: e.posterUrl?.trim() || m.posterUrl,
+    backdropUrl: e.backdropUrl?.trim() || m.backdropUrl,
+    trailerKey: e.trailerKey?.trim() || m.trailerKey,
+    certificate: e.certificate?.trim() || m.certificate,
+    featured: !!e.featured,
+    popularity: (m.popularity ?? 0) + (e.boost ?? 0),
+  };
+}
+
+/**
+ * One city's films, cinemas and showtimes with the admin's changes applied.
+ * With `admin`, hidden films, cinemas and shows are kept (marked) so they can be shown again.
+ */
+export const getCityPayload = cache((cityId: string, admin = false): CityPayload => {
   const city = getCity(cityId);
   let raw: RawCity;
   try {
     raw = readJson<RawCity>(`cities/${city.id}.json`);
   } catch {
-    raw = { city: city.id, fetchedAt: new Date().toISOString(), movies: [], cinemas: [], sessions: [] };
+    // No data yet for this city: fetch it in the background
+    raw = { city: city.id, fetchedAt: new Date(0).toISOString(), movies: [], cinemas: [], sessions: [] };
   }
+  refreshIfStale(city.id, raw.fetchedAt);
   const movies = loadMovies();
+  const o = getOverrides();
 
-  // Drop sessions for dates already gone (snapshot from an earlier day)
+  // Shows added by the admin join the listings
+  const added: RawSession[] = o.added
+    .filter((a) => a.city === city.id)
+    .map((a) => [a.did, a.cinemaId, a.date, a.time, a.screen, a.format, a.language, '', a.classes.map(([l, p, t]) => [l, p, t, t] as [string, number, number, number])]);
+  const allSessions = [...raw.sessions, ...added];
+
+  // Drop dates already gone. A film whose listed dates are all in the past (an old snapshot) keeps its
+  // last listed day, which the browser carries forward until the listings are refreshed.
   const today = istToday();
-  const sessions = raw.sessions.filter((s) => s[2] >= today || raw.sessions.every((x) => x[2] < today));
+  const hiddenMovie = (id: number) => !admin && !!o.movies[id]?.hidden;
+  const hiddenCinema = (id: number) => !admin && !!o.cinemas[id]?.hidden;
+  const latest = new Map<number, string>();
+  allSessions.forEach((s) => s[2] > (latest.get(s[0]) ?? '') && latest.set(s[0], s[2]));
+  const sessions = allSessions.filter((s) => {
+    if (hiddenMovie(s[0]) || hiddenCinema(s[1])) return false;
+    const last = latest.get(s[0])!;
+    return last >= today ? s[2] >= today : s[2] === last;
+  });
 
-  const showing = raw.movies.filter((id) => movies.has(id) && raw.sessions.some((s) => s[0] === id));
-  const now = showing.map((id) => toMovie(movies.get(id)!, 'now_showing', raw.sessions)).sort((a, b) => (b.popularity ?? 0) - (a.popularity ?? 0));
+  const listed = [...raw.movies, ...added.map((a) => a[0]).filter((id) => !raw.movies.includes(id))];
+  const showing = listed.filter((id) => movies.has(id) && !hiddenMovie(id) && sessions.some((s) => s[0] === id));
+  const now = showing
+    .map((id) => applyMovieEdit(toMovie(movies.get(id)!, 'now_showing', sessions), o.movies[id]))
+    .sort((a, b) => (b.popularity ?? 0) - (a.popularity ?? 0));
   // Advance bookings go after films already running
   now.sort((a, b) => Number(!!a.advance) - Number(!!b.advance));
   const soon = loadUpcoming()
-    .filter((id) => !showing.includes(id) && movies.has(id))
-    .map((id) => toMovie(movies.get(id)!, 'coming_soon', []));
+    .filter((id) => !showing.includes(id) && movies.has(id) && !hiddenMovie(id))
+    .map((id) => applyMovieEdit(toMovie(movies.get(id)!, 'coming_soon', []), o.movies[id]));
 
-  const cinemas = raw.cinemas.map((c) => {
-    const mine = raw.sessions.filter((s) => s[1] === c.id);
-    const byAudi = new Map<string, RawSession[]>();
-    mine.forEach((s) => byAudi.set(s[4], [...(byAudi.get(s[4]) ?? []), s]));
-    const screens: Screen[] = [...byAudi.entries()].map(([name, ss]) => {
-      const total = Math.max(...ss.map((s) => s[8].reduce((a, x) => a + x[2], 0)));
-      const reclinerOnly = ss[0][8].every((x) => /reclin|lounge|sofa|bed/i.test(x[0]));
-      return { name, formats: countBy(ss.map((s) => formatName(s[5]))), kind: screenKind(total, reclinerOnly) };
+  const cinemas = raw.cinemas
+    .filter((c) => !hiddenCinema(c.id))
+    .map((c) => {
+      const mine = allSessions.filter((s) => s[1] === c.id);
+      const byAudi = new Map<string, RawSession[]>();
+      mine.forEach((s) => byAudi.set(s[4], [...(byAudi.get(s[4]) ?? []), s]));
+      const screens: Screen[] = [...byAudi.entries()].map(([name, ss]) => {
+        const total = Math.max(...ss.map((s) => s[8].reduce((a, x) => a + x[2], 0)));
+        const reclinerOnly = ss[0][8].every((x) => /reclin|lounge|sofa|bed/i.test(x[0]));
+        return { name, formats: countBy(ss.map((s) => formatName(s[5]))), kind: screenKind(total, reclinerOnly) };
+      });
+      const cinema = toCinema(c, city.id, city.name, screens);
+      const e = o.cinemas[c.id];
+      if (!e) return cinema;
+      return {
+        ...cinema,
+        name: e.name?.trim() || cinema.name,
+        highlight: e.highlight?.trim() || cinema.highlight,
+        cancellable: e.cancellable ?? cinema.cancellable,
+      };
     });
-    return toCinema(c, city.id, city.name, screens);
-  });
 
-  return { city: city.id, fetchedAt: raw.fetchedAt, movies: [...now, ...soon], cinemas, sessions };
+  const prefix = `${city.id}.`;
+  const showEdits = Object.fromEntries(Object.entries(o.shows).filter(([id]) => id.startsWith(prefix)));
+
+  return {
+    city: city.id,
+    fetchedAt: raw.fetchedAt,
+    movies: [...now, ...soon],
+    cinemas,
+    sessions,
+    settings: o.settings,
+    offers: admin ? o.offers : o.offers.filter((x) => x.active),
+    showEdits,
+    taken: takenSeats(city.id),
+  };
 });
+
+/** Every film in the snapshot, for the admin's film list */
+export function allMovies(): Movie[] {
+  const o = getOverrides();
+  return [...loadMovies().values()].map((d) => applyMovieEdit(toMovie(d, 'now_showing', []), o.movies[d.id]));
+}

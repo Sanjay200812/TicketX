@@ -14,10 +14,10 @@ const path = require('path');
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36';
 const BASE = 'https://www.district.in';
 const DATA = path.join(__dirname, '../src/data');
-const MOVIES_PER_CITY = 14;
-const DAYS = 2;
+const MOVIES_PER_CITY = 20;
+const DAYS = 3;
 
-const CITIES = ['hyderabad', 'bengaluru', 'chennai', 'mumbai', 'delhi-ncr', 'pune', 'kolkata', 'kochi', 'vizag', 'vijayawada', 'guntur'];
+const CITIES = ['hyderabad', 'bengaluru', 'chennai', 'mumbai', 'delhi-ncr', 'pune', 'kolkata', 'kochi', 'vizag', 'vijayawada', 'guntur', 'narasaraopet'];
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 

@@ -62,6 +62,8 @@ export interface Movie {
   /** YouTube video key for the official trailer */
   trailerKey?: string;
   tmdbId?: number;
+  /** Pinned to the home carousel by the admin */
+  featured?: boolean;
   popularity?: number;
   /** Booking is open but the first show is more than a day away */
   advance?: boolean;
@@ -143,6 +145,8 @@ export interface Show {
   maxPrice: number;
   /** True when the times come from the listings for this date; false when carried forward from an earlier day */
   listed: boolean;
+  /** Hidden by the admin (only present in the admin dashboard) */
+  hidden?: boolean;
 }
 
 export interface SeatTier {

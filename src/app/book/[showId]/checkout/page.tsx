@@ -10,7 +10,7 @@ import { BookingHeader, HoldTimer } from '@/components/BookingChrome';
 import { OrderSummary } from '@/components/OrderSummary';
 import { Field } from '@/components/Overlays';
 import { Button } from '@/components/ui';
-import { OFFERS } from '@/lib/catalog';
+import { useCatalog } from '@/context/CatalogContext';
 import { inr, priceBooking } from '@/lib/format';
 import { useBookingDraft } from '@/lib/useBookingDraft';
 import { useTicketX } from '@/context/TicketXContext';
@@ -37,6 +37,7 @@ export default function CheckoutPage() {
   const router = useRouter();
   const { data, draft, ready } = useBookingDraft(showId);
   const { user, requireSignIn, addBooking, bookings, toast } = useTicketX();
+  const { offers, settings } = useCatalog();
   const [contact, setContact] = useState({ name: '', phone: '', email: '' });
   const [code, setCode] = useState('');
   const [promo, setPromo] = useState<string | null>(null);
@@ -57,9 +58,9 @@ export default function CheckoutPage() {
   if (!ready || !data || !draft) return <div className="min-h-screen" />;
   const { show, movie, cinema } = data;
   const firstBooking = bookings.length === 0;
-  const price = priceBooking({ show, seats: draft.seats, promo, firstBooking });
+  const price = priceBooking({ show, seats: draft.seats, promo, firstBooking, offers, settings });
   const promoState = promo ? (price.promoError ? { ok: false, msg: price.promoError } : { ok: true, msg: `${promo} applied — you save ${inr(price.discount)}` }) : null;
-  const effective = price.promoError ? priceBooking({ show, seats: draft.seats, promo: null, firstBooking }) : price;
+  const effective = price.promoError ? priceBooking({ show, seats: draft.seats, promo: null, firstBooking, offers, settings }) : price;
 
   const pay = async () => {
     if (!user) return requireSignIn();
@@ -102,7 +103,20 @@ export default function CheckoutPage() {
       status: 'confirmed',
       contact: { name: contact.name.trim(), phone: contact.phone, email: contact.email.trim() },
     };
+    const res = await fetch('/api/bookings', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(booking) }).catch(() => null);
+    if (res && !res.ok) {
+      const err = (await res.json().catch(() => ({}))) as { error?: string };
+      setPaying(null);
+      setError(err.error ?? 'We could not confirm these seats. Please pick again.');
+      if (res.status === 409) {
+        toast(err.error ?? 'Some seats were just booked by someone else', 'error');
+        router.replace(`/book/${show.id}`);
+        router.refresh();
+      }
+      return;
+    }
     addBooking(booking);
+    router.refresh();
     // The ticket page clears the draft; clearing it here would trip the hold guard and bounce back to seats
     router.replace(`/tickets/${id}?new=1`, { transitionTypes: ['nav-forward'] });
     toast('Booking confirmed', 'success');
@@ -186,7 +200,7 @@ export default function CheckoutPage() {
               )}
             </AnimatePresence>
             <div className="mt-4 grid gap-2 sm:grid-cols-2">
-              {OFFERS.map((o) => (
+              {offers.map((o) => (
                 <button
                   key={o.code}
                   onClick={() => {

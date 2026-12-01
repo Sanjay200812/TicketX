@@ -66,6 +66,8 @@ export function Header() {
   if (inBooking) return null;
 
   return (
+    <>
+    <Announcement />
     <header
       className={clsx(
         'sticky top-0 z-50 w-full transition-[background,border-color] duration-300',
@@ -133,12 +135,29 @@ export function Header() {
         </div>
       </div>
     </header>
+    </>
+  );
+}
+
+/** Site-wide message set in the admin dashboard */
+function Announcement() {
+  const { settings } = useCatalog();
+  const [closed, setClosed] = useState(false);
+  if (!settings.announcement || closed) return null;
+  const tone = settings.announcementTone === 'alert' ? 'bg-low/90 text-white' : settings.announcementTone === 'info' ? 'bg-panel-3 text-cream' : 'bg-marquee text-white';
+  return (
+    <div className={clsx('relative px-10 py-2 text-center text-[13px] font-medium', tone)}>
+      {settings.announcement}
+      <button onClick={() => setClosed(true)} aria-label="Dismiss" className="absolute right-3 top-1/2 -translate-y-1/2 opacity-80 hover:opacity-100">
+        <X size={15} />
+      </button>
+    </div>
   );
 }
 
 export function MobileNav() {
   const pathname = usePathname();
-  if (pathname.startsWith('/book')) return null;
+  if (pathname.startsWith('/book') || pathname.startsWith('/admin')) return null;
   return (
     <nav className="fixed inset-x-0 bottom-0 z-50 border-t border-line bg-canvas/92 pb-[env(safe-area-inset-bottom)] backdrop-blur-xl md:hidden">
       <div className="mx-auto grid max-w-md grid-cols-4">
@@ -160,7 +179,7 @@ export function MobileNav() {
 export function Footer() {
   const pathname = usePathname();
   const { city, fetchedAt } = useCatalog();
-  if (pathname.startsWith('/book')) return null;
+  if (pathname.startsWith('/book') || pathname.startsWith('/admin')) return null;
   return (
     <footer className="mt-24 border-t border-line pb-24 md:pb-10">
       <div className="mx-auto grid max-w-7xl gap-10 px-4 pt-12 sm:px-6 md:grid-cols-[1.4fr_1fr_1fr_1fr]">
@@ -190,7 +209,12 @@ export function Footer() {
         ))}
       </div>
       <div className="mx-auto mt-12 flex max-w-7xl flex-col gap-2 border-t border-line px-4 pt-6 text-xs text-faint sm:flex-row sm:justify-between sm:px-6">
-        <span>© {new Date().getFullYear()} TicketX. Ticket prices include GST. Convenience fee is charged per ticket.</span>
+        <span>
+          © {new Date().getFullYear()} TicketX. Ticket prices include GST. Convenience fee is charged per ticket. ·{' '}
+          <Link href="/admin" className="hover:text-cream">
+            Admin
+          </Link>
+        </span>
         <span className="max-w-xl sm:text-right">
           Films, posters, showtimes, screens and seat prices as listed on District (updated {new Date(fetchedAt).toLocaleDateString('en-IN', { day: 'numeric', month: 'short' })}). TicketX is
           not affiliated with District or BookMyShow. Seat positions are laid out from each class&apos;s seat count; bookings are a demo.

@@ -1,4 +1,4 @@
-import type { Area, Cinema, Offer, Screen } from './types';
+import type { Area, Cinema, Screen } from './types';
 
 export function distanceKm(a: { lat: number; lng: number }, b: { lat: number; lng: number }) {
   const R = 6371;
@@ -92,29 +92,3 @@ function addressArea(address: string) {
   const parts = address.split(',').map((p) => p.trim()).filter((p) => p && !/\d{6}|India|Telangana|Karnataka|Maharashtra|Tamil Nadu|Kerala|Andhra Pradesh|West Bengal|Delhi/i.test(p));
   return parts[parts.length - 1] ?? '';
 }
-
-export const OFFERS: Offer[] = [
-  {
-    code: 'FIRSTSHOW',
-    title: '20% off your first booking',
-    description: 'Up to ₹150 off on tickets for new TicketX users.',
-    terms: 'Valid on ticket value only. One use per account.',
-  },
-  {
-    code: 'WEEKDAY100',
-    title: '₹100 off Mon–Thu shows',
-    description: 'Book 2 or more tickets for any weekday show.',
-    terms: 'Show date must be Monday to Thursday. Minimum 2 tickets.',
-  },
-  {
-    code: 'MORNING',
-    title: 'Flat ₹60 off morning shows',
-    description: 'For any show starting before 12:00 noon.',
-    terms: 'Minimum 2 tickets. Not valid on IMAX or 4DX.',
-  },
-];
-
-export const CONVENIENCE_FEE_PER_TICKET = 28;
-export const GST_RATE = 0.18;
-/** Most tickets a single booking can hold */
-export const MAX_SEATS = 10;
